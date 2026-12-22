@@ -227,7 +227,7 @@ for i,a in enumerate(ARTICLES):
 <p class="meta">{a['date']}{credit}</p>
 <img class="aimg" src="/img/{a['img']}" alt="{esc(a['title'])}">
 {body_htmls}
-<div class="followrow"><a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">Follow on X</a><a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Follow on Instagram</a></div>
+<div class="followrow"><a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">Follow on X</a><a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Follow on Instagram</a><a href="https://www.facebook.com/popbeacondaily" target="_blank" rel="noopener">Follow on Facebook</a><a href="https://www.tiktok.com/@popbeacondaily" target="_blank" rel="noopener">Follow on TikTok</a></div>
 <h3 class="more">More from the beacon</h3>
 <div class="grid">{more}</div>
 </article>"""
