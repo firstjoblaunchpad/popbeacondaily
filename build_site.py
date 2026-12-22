@@ -1,0 +1,273 @@
+import os, html, json
+for d in ["articles","category"]: os.makedirs(os.path.join("/workspace/pbsite",d), exist_ok=True)
+
+OUT = "/workspace/pbsite"
+BASE = "https://popbeacondaily.com"
+
+CSS = """
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0d0d10;color:#f4f2f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1060px;margin:0 auto;padding:0 18px}
+header.site{border-bottom:1px solid #26262e;background:rgba(13,13,16,.95);position:sticky;top:0;z-index:50}
+.head-in{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1060px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{height:40px;width:auto}
+.brand span{font-weight:800;letter-spacing:.5px;font-size:1.05rem;color:#fff}
+.brand span b{color:#ff2e88}
+.follow{background:#ff2e88;color:#fff;font-weight:700;font-size:.85rem;padding:8px 16px;border-radius:999px}
+nav.main{border-bottom:1px solid #26262e}
+nav.main .wrap{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:0 18px}
+nav.main a{padding:12px 12px;color:#a4a2b3;font-weight:600;font-size:.9rem}
+nav.main a:hover,nav.main a.on{color:#ff2e88}
+.rail{font-size:1.15rem;margin:26px 0 16px;color:#fff;border-left:4px solid #ff2e88;padding-left:10px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;background:#17171c;border:1px solid #26262e;border-radius:16px;overflow:hidden;margin-bottom:26px}
+.hero img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.hero .hx{padding:22px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.chip{display:inline-block;background:#ff2e88;color:#fff;font-size:.7rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;align-self:flex-start}
+.chip.solid{align-self:flex-start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card{background:#17171c;border:1px solid #26262e;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card .c-in{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:1rem;line-height:1.35;color:#fff}
+.card p{color:#a4a2b3;font-size:.85rem;flex:1}
+time{color:#7a7889;font-size:.75rem}
+.hero h3{font-size:1.5rem;line-height:1.25}
+.hero p{color:#c9c7d4;font-size:.95rem}
+.band{margin:34px 0 10px;background:linear-gradient(135deg,#1b0d16,#17171c);border:1px solid #33203c;border-radius:16px;padding:26px;text-align:center}
+.band h2{color:#fff;margin-bottom:6px}
+.band p{color:#a4a2b3;max-width:520px;margin:0 auto 14px}
+.btn{display:inline-block;background:#ff2e88;color:#fff;font-weight:700;padding:10px 22px;border-radius:999px}
+footer.site{border-top:1px solid #26262e;margin-top:44px;padding:26px 0 40px;color:#7a7889;font-size:.85rem}
+.f-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:10px}
+.f-links a{color:#a4a2b3;font-weight:600}
+.f-links a:hover{color:#ff2e88}
+.f-note{text-align:center;max-width:560px;margin:0 auto;line-height:1.6}
+article.art{max-width:720px;margin:0 auto;padding:30px 18px 20px}
+article.art h1{font-size:1.9rem;line-height:1.25;margin:12px 0 8px;color:#fff}
+article.art .dek{color:#c9c7d4;font-size:1.05rem;margin-bottom:10px}
+.meta{color:#7a7889;font-size:.85rem;margin-bottom:18px}
+.meta b{color:#ff2e88}
+article.art .aimg{width:100%;border-radius:14px;margin-bottom:20px}
+article.art p.body{color:#dcd9e6;font-size:1.02rem;margin-bottom:16px}
+.followrow{display:flex;gap:10px;margin:24px 0}
+.followrow a{border:1px solid #33323e;color:#f4f2f7;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.85rem}
+.followrow a:hover{border-color:#ff2e88;color:#ff2e88}
+h3.more{margin:30px 0 14px;border-left:4px solid #ff2e88;padding-left:10px}
+.pagehead{max-width:1060px;margin:0 auto;padding:30px 18px 4px}
+.pagehead h1{font-size:1.6rem}
+.pagehead p{color:#a4a2b3;margin-top:4px}
+.static{max-width:680px;margin:0 auto;padding:30px 18px}
+.static h1{font-size:1.7rem;margin-bottom:14px;color:#fff}
+.static h2{font-size:1.05rem;margin:20px 0 6px;color:#fff}
+.static p{color:#c9c7d4;margin-bottom:12px}
+.static a{color:#ff2e88;font-weight:600}
+.sbox{display:flex;gap:10px;max-width:520px;margin:20px auto}
+.sbox input{flex:1;background:#17171c;border:1px solid #33323e;border-radius:999px;padding:12px 18px;color:#f4f2f7;font-size:1rem;outline:none}
+.sbox input:focus{border-color:#ff2e88}
+@media(max-width:760px){
+ .hero{grid-template-columns:1fr}
+ .brand span{display:none}
+ .follow{padding:7px 12px}
+ article.art h1{font-size:1.45rem}
+}
+"""
+
+def esc(s): return html.escape(s, quote=True)
+
+ARTICLES = [
+ dict(slug="ishowspeed-opens-bts-final-singapore-show", title="iShowSpeed opens BTS' final Singapore show",
+  dek="The streamer brought the torch entrance before the seven members took the stage for the tour's last date.",
+  cat="Music", date="December 22, 2026", img="speed-bts.jpg", credit="via Complex", source_url="",
+  body=["iShowSpeed opened BTS' fourth and final show at Singapore National Stadium on Tuesday, kicking things off with a torch-lit entrance before the seven members took the stage for the last date of the run.",
+   "It's the second time Speed and the group have crossed paths this year: he met all seven members at the 2026 FIFA World Cup final back in July. BTS' Arirang world tour continues in Jakarta from December 26."]),
+ dict(slug="mariah-carey-25-weeks-at-number-one", title="Mariah Carey's Christmas classic hits 25 weeks at No. 1",
+  dek="All I Want for Christmas Is You logs a 25th week on top of the Hot 100 and is now 2x Diamond.",
+  cat="Charts", date="December 22, 2026", img="mariah.jpg", credit="via Billboard", source_url="",
+  body=["'All I Want for Christmas Is You' just logged its 25th week at No. 1 on the Billboard Hot 100, and the holiday classic is now certified 2x Diamond.",
+   "It's Carey's 104th total week on top across 19 chart-toppers, and she marked the milestone with a thank-you to the Lambily. Next stop: singing the national anthem at the 2027 Super Bowl."]),
+ dict(slug="cardi-b-t-magazine-every-era", title="Cardi B goes from wife to 'side piece' and every era in between",
+  dek="The rapper gets candid in a new T Magazine interview about every version of herself.",
+  cat="Music", date="December 22, 2026", img="cardi-tmag.jpg", credit="via T Magazine", source_url="",
+  body=["Cardi B opened up about every version of herself in a new T Magazine interview: 'I've been poor, I've been rich, I've been a nine-to-five girl, a college girl... I went from wife to \"side piece\" and every era in between.'",
+   "The full sit-down pairs the reflection with a high-fashion photo shoot to match."]),
+ dict(slug="erykah-badu-black-music-icon-award", title="Erykah Badu to receive Black Music Icon Award",
+  dek="The 2027 Recording Academy Honors tribute is set for February 4 in Los Angeles.",
+  cat="Music", date="December 22, 2026", img="badu.jpg", credit="via GRAMMY.com", source_url="",
+  body=["Erykah Badu will receive the Black Music Icon Award at the 2027 Recording Academy Honors, set for February 4 in Los Angeles, with Jermaine Dupri also being honored.",
+   "It caps a big run for Badu: her 2026 album with The Alchemist, 'Before the World Blows (The Abi and Alan Experiment),' was her first studio album in 16 years, and she picked up her fifth Grammy in 2025 for '3:AM' with Rapsody."]),
+ dict(slug="nike-cuts-kevin-durant-over-youth-league", title="Nike cuts Kevin Durant; LeBron expected to exit youth league to keep his deal",
+  dek="Nike ended Durant's lifetime contract over his stake in the Futures Basketball League.",
+  cat="Sports", date="December 22, 2026", img="durant-nike.jpg", credit="via ESPN", source_url="",
+  body=["Nike has abruptly cut ties with Kevin Durant, ending his lifetime deal over his ownership stake in the Futures Basketball League, the youth league he co-founded.",
+   "ESPN's Shams Charania reports LeBron James and Paolo Banchero are now expected to remove themselves from the league to protect their own Nike deals. Both were early investors alongside Derrick Rose and Rich Kleiman's Boardroom."]),
+ dict(slug="natalie-nunn-nicki-minaj-should-have-called", title="Natalie Nunn says Nicki Minaj should have called before name-dropping her",
+  dek="Nunn responds after Minaj mentioned her during her recent media run.",
+  cat="Culture", date="December 22, 2026", img="nicki-nunn.jpg", credit="via MS NOW", source_url="",
+  body=["Natalie Nunn says Nicki Minaj should have picked up the phone before name-dropping her, responding after the rapper mentioned her during her recent media run."]),
+ dict(slug="sky-ferreira-stan-culture-demented", title="Sky Ferreira calls stan culture 'demented'",
+  dek="She says artists 'use their fanbases irresponsibly' as fans link it to the Charli XCX beef.",
+  cat="Music", date="December 22, 2026", img="sky-ferreira.jpg", credit="via Consequence", source_url="",
+  body=["Sky Ferreira called stan culture 'demented,' posting that some artists 'use their fanbases irresponsibly' and that the online dynamic around fandoms has gotten out of hand.",
+   "Fans quickly connected the post to her long-running feud with Charli XCX, though Ferreira didn't name names."]),
+ dict(slug="nick-fuentes-backs-john-mcentee-2028", title="Nick Fuentes backs John McEntee for 2028",
+  dek="Fuentes wants Trump's former personnel director as the movement's next standard-bearer.",
+  cat="Politics", date="December 22, 2026", img="fuentes.jpg", credit="via AP", source_url="",
+  body=["Nick Fuentes says he wants John McEntee, Trump's former White House personnel director, as the MAGA movement's 2028 standard-bearer. 'We need a candidate that calls back to that golden age of America, the golden age of Trumpism... it's John McEntee,' Fuentes said.",
+   "McEntee's response was measured: 'There's no campaign yet, but we welcome everyone.'"]),
+ dict(slug="ben-shapiro-210000-youtube-subscribers", title="Ben Shapiro reportedly lost 210,000 YouTube subscribers in 2026",
+  dek="Turning Point USA gained 2.8 million the same year as the right's online landscape keeps shifting.",
+  cat="Politics", date="December 22, 2026", img="ben-shapiro.jpg", credit="", source_url="",
+  body=["Ben Shapiro reportedly lost 210,000 YouTube subscribers in 2026, while Turning Point USA gained 2.8 million and Tucker Carlson added 710,000.",
+   "His monthly views have also slid, from 177 million in March 2024 to 35 million in October 2026."]),
+ dict(slug="rihanna-asap-rocky-awge-holiday-party", title="Rihanna and A$AP Rocky light up the AWGE holiday party",
+  dek="The couple matched in sleek all-black looks for A$AP's bash in LA.",
+  cat="Culture", date="December 22, 2026", img="rihanna-awge.jpg", credit="via WWD", source_url="",
+  body=["Rihanna and A$AP Rocky lit up A$AP's AWGE holiday party in Los Angeles, matching each other in sleek all-black looks."]),
+]
+
+CATS = [("Music","Music stories, drops and moments."),
+        ("Charts","Chart moves and the numbers behind them."),
+        ("Sports","Sports stories with a pop culture hook."),
+        ("Politics","Celebrity-adjacent politics and media."),
+        ("Culture","The moments everyone will be talking about.")]
+
+def page(title, desc, og_img, path, body_html, active):
+    og = f'\n<meta property="og:title" content="{esc(title)}">\n<meta property="og:description" content="{esc(desc)}">\n<meta property="og:url" content="{BASE}{path}">\n<meta property="og:type" content="website">'
+    if og_img: og += f'\n<meta property="og:image" content="{og_img}">'
+    navlinks = [("Home","/"),("Music","/category/music.html"),("Charts","/category/charts.html"),("Sports","/category/sports.html"),("Politics","/category/politics.html"),("Culture","/category/culture.html"),("Search","/search.html"),("Newsletter","/newsletter.html")]
+    nav = "".join(f'<a href="{u}" class="{"on" if l==active else ""}">{l}</a>' for l,u in navlinks)
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)} | Pop Beacon Daily</title>
+<meta name="description" content="{esc(desc)}">{og}
+<link rel="icon" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch.png">
+<style>{CSS}</style>
+</head>
+<body>
+<header class="site"><div class="head-in">
+<a class="brand" href="/"><img src="/img/logo-header.png" alt="Pop Beacon Daily"><span>POP <b>BEACON</b> DAILY</span></a>
+<a class="follow" href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Follow</a>
+</div></header>
+<nav class="main"><div class="wrap">{nav}</div></nav>
+{body_html}
+<footer class="site"><div class="wrap">
+<div class="f-links"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/advertise.html">Advertise</a><a href="/privacy.html">Privacy</a><a href="/search.html">Search</a><a href="/newsletter.html">Newsletter</a></div>
+<div class="f-note">Celebrity news, charts &amp; cultural updates, daily.<br>Pop Beacon Daily is not affiliated with the artists we cover. &copy; 2026 Pop Beacon Daily</div>
+</div></footer>
+</body></html>"""
+
+def card(a):
+    return f'<a class="card" href="/articles/{a["slug"]}.html"><img loading="lazy" src="/img/{a["img"]}" alt="{esc(a["title"])}"><div class="c-in"><span class="chip solid">{a["cat"]}</span><h3>{esc(a["title"])}</h3><p>{esc(a["dek"])}</p><time>{a["date"]}</time></div></a>'
+
+# Homepage
+hero, rest = ARTICLES[0], ARTICLES[1:]
+grid = "".join(card(a) for a in rest)
+home = f"""<div class="wrap">
+<h2 class="rail">Latest stories</h2>
+<a class="hero" href="/articles/{hero['slug']}.html"><img src="/img/{hero['img']}" alt="{esc(hero['title'])}"><div class="hx"><span class="chip solid">{hero['cat']}</span><h3>{esc(hero['title'])}</h3><p>{esc(hero['dek'])}</p><time>{hero['date']}</time></div></a>
+<div class="grid">{grid}</div>
+<section class="band"><h2>The Daily Beacon</h2><p>Celebrity news, charts and cultural updates, delivered to your inbox every day. No noise, just the signal.</p><a class="btn" href="/newsletter.html">Get the newsletter</a></section>
+</div>"""
+open(f"{OUT}/index.html","w").write(page("Pop Beacon Daily","Celebrity news, charts and cultural updates, delivered daily. A beacon in the noise.",f"{BASE}/img/lockup.png","/",home,"Home"))
+
+# Article pages
+for i,a in enumerate(ARTICLES):
+    body_htmls = "".join(f'<p class="body">{esc(p)}</p>' for p in a["body"])
+    credit = f' &middot; <b>{a["credit"]}</b>' if a["credit"] else ""
+    others = [x for j,x in enumerate(ARTICLES) if j!=i][:3]
+    more = "".join(card(x) for x in others)
+    art = f"""<article class="art">
+<span class="chip solid">{a['cat']}</span>
+<h1>{esc(a['title'])}</h1>
+<p class="dek">{esc(a['dek'])}</p>
+<p class="meta">{a['date']}{credit}</p>
+<img class="aimg" src="/img/{a['img']}" alt="{esc(a['title'])}">
+{body_htmls}
+<div class="followrow"><a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">Follow on X</a><a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Follow on Instagram</a></div>
+<h3 class="more">More from the beacon</h3>
+<div class="grid">{more}</div>
+</article>"""
+    open(f"{OUT}/articles/{a['slug']}.html","w").write(page(a["title"],a["dek"],f"{BASE}/img/{a['img']}",f"/articles/{a['slug']}.html",art,""))
+
+# Category pages
+for cat,cdesc in CATS:
+    items = [a for a in ARTICLES if a["cat"]==cat]
+    g = "".join(card(a) for a in items)
+    ph = f'<div class="pagehead"><h1>{cat}</h1><p>{cdesc}</p></div><div class="wrap"><div class="grid" style="margin-top:16px">{g}</div></div>'
+    open(f"{OUT}/category/{cat.lower()}.html","w").write(page(f"{cat} news",cdesc,f"{BASE}/img/lockup.png",f"/category/{cat.lower()}.html",ph,cat))
+
+# Search index
+idx = [dict(slug=a["slug"],title=a["title"],dek=a["dek"],cat=a["cat"],date=a["date"],body=" ".join(a["body"])) for a in ARTICLES]
+open(f"{OUT}/search-index.js","w").write("const PB_INDEX = " + json.dumps(idx) + ";")
+
+search_html = """<div class="pagehead"><h1>Search</h1><p>Search every story on the beacon.</p></div>
+<div class="sbox"><input id="q" type="search" placeholder="Search stories, artists, topics..." autofocus></div>
+<div class="wrap"><div class="grid" id="results" style="margin-top:10px"></div>
+<p id="empty" style="display:none;color:#a4a2b3;text-align:center;margin:20px">No stories match that search yet.</p></div>
+<script src="/search-index.js"></script>
+<script>
+const q=document.getElementById('q'),res=document.getElementById('results'),empty=document.getElementById('empty');
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML}
+function card(a){return `<a class="card" href="/articles/${a.slug}.html"><div class="c-in"><span class="chip solid">${a.cat}</span><h3>${esc(a.title)}</h3><p>${esc(a.dek)}</p><time>${a.date}</time></div></a>`}
+function run(){
+const t=q.value.trim().toLowerCase();
+if(!t){res.innerHTML='';empty.style.display='none';return}
+const hits=PB_INDEX.filter(a=>(a.title+' '+a.dek+' '+a.cat+' '+a.body).toLowerCase().includes(t));
+res.innerHTML=hits.map(card).join('');empty.style.display=hits.length?'none':'block'}
+q.addEventListener('input',run);run();
+</script>"""
+open(f"{OUT}/search.html","w").write(page("Search","Search every Pop Beacon Daily story.",f"{BASE}/img/lockup.png","/search.html",search_html,"Search"))
+
+newsletter = """<div class="pagehead"><h1>The Daily Beacon</h1><p>Celebrity news, charts and cultural updates, delivered to your inbox every day.</p></div>
+<div class="static" style="text-align:center;max-width:560px">
+<p>Every day, one email with the stories that matter: the breaking moments, the chart moves and the conversation everyone is having. No noise, just the signal.</p>
+<p style="color:#7a7889;font-size:.85rem">Free forever. Unsubscribe anytime.</p>
+<div id="tally-embed"><!-- TALLY EMBED --></div>
+</div>"""
+open(f"{OUT}/newsletter.html","w").write(page("Newsletter","Get the Daily Beacon: Pop Beacon Daily's newsletter.",f"{BASE}/img/lockup.png","/newsletter.html",newsletter,"Newsletter"))
+
+about = """<div class="static">
+<h1>About Pop Beacon Daily</h1>
+<p>Pop Beacon Daily is a celebrity-news brand: the breaking moments, the chart moves and the cultural conversation, delivered daily. A beacon in the noise.</p>
+<p>We cover music, charts, sports with a pop culture hook, celebrity-adjacent politics and the internet moments everyone will be talking about tomorrow.</p>
+<h2>Where to find us</h2>
+<p>We post as stories break on <a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">X</a>, <a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/popbeacondaily" target="_blank" rel="noopener">Facebook</a>.</p>
+<p>Pop Beacon Daily is not affiliated with the artists we cover.</p>
+</div>"""
+open(f"{OUT}/about.html","w").write(page("About","About Pop Beacon Daily: a beacon in the noise.",f"{BASE}/img/lockup.png","/about.html",about,""))
+
+contact = """<div class="static">
+<h1>Contact</h1>
+<p>For press, partnerships and general inquiries: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
+<p>You can also find us on <a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">X</a>, <a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/popbeacondaily" target="_blank" rel="noopener">Facebook</a>.</p>
+</div>"""
+open(f"{OUT}/contact.html","w").write(page("Contact","Contact Pop Beacon Daily: press@popbeacondaily.com",f"{BASE}/img/lockup.png","/contact.html",contact,""))
+
+adv = """<div class="static">
+<h1>Advertise</h1>
+<p>Put your brand in front of a fast-growing pop culture audience across X, Instagram, Facebook and popbeacondaily.com.</p>
+<p>We offer story placements, sponsored posts and newsletter sponsorships.</p>
+<p>For rates and the media kit: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
+</div>"""
+open(f"{OUT}/advertise.html","w").write(page("Advertise","Advertise with Pop Beacon Daily.",f"{BASE}/img/lockup.png","/advertise.html",adv,""))
+
+priv = """<div class="static">
+<h1>Privacy</h1>
+<p>Pop Beacon Daily keeps things simple. This site does not run third-party ad trackers or sell your data.</p>
+<p><b>Newsletter.</b> If you subscribe to the Daily Beacon, we keep your email address to send you the newsletter. You can unsubscribe at any time from any email.</p>
+<p><b>Analytics.</b> We use privacy-respecting, aggregate analytics to see which stories are read. Nothing is tied back to you personally.</p>
+<p><b>Contact.</b> If you email us, we keep the conversation on file so we can reply. Questions: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
+<p><i>Last updated December 22, 2026.</i></p>
+</div>"""
+open(f"{OUT}/privacy.html","w").write(page("Privacy","Privacy policy for Pop Beacon Daily.",f"{BASE}/img/lockup.png","/privacy.html",priv,""))
+
+print("pages written:")
+import glob
+for f in sorted(glob.glob(OUT+"/**/*.html", recursive=True)): print(" ", f.replace(OUT+"/",""))
