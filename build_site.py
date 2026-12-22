@@ -6,66 +6,69 @@ BASE = "https://popbeacondaily.com"
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#0d0d10;color:#f4f2f7;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
+body{background:#ffffff;color:#1c1a22;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
-header.site{border-bottom:1px solid #26262e;background:rgba(13,13,16,.95);position:sticky;top:0;z-index:50}
+header.site{border-bottom:1px solid #f3e2ef;background:rgba(255,255,255,.96);position:sticky;top:0;z-index:50}
 .head-in{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;max-width:1060px;margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px}
 .brand img{height:40px;width:auto}
-.brand span{font-weight:800;letter-spacing:.5px;font-size:1.05rem;color:#fff}
+.brand span{font-weight:800;letter-spacing:.5px;font-size:1.05rem;color:#1c1a22}
 .brand span b{color:#ff2e88}
 .follow{background:#ff2e88;color:#fff;font-weight:700;font-size:.85rem;padding:8px 16px;border-radius:999px}
-nav.main{border-bottom:1px solid #26262e}
+.follow:hover{background:#e01f74}
+nav.main{border-bottom:1px solid #f3e2ef}
 nav.main .wrap{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;padding:0 18px}
-nav.main a{padding:12px 12px;color:#a4a2b3;font-weight:600;font-size:.9rem}
+nav.main a{padding:12px 12px;color:#6f6d7a;font-weight:600;font-size:.9rem}
 nav.main a:hover,nav.main a.on{color:#ff2e88}
-.rail{font-size:1.15rem;margin:26px 0 16px;color:#fff;border-left:4px solid #ff2e88;padding-left:10px}
-.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;background:#17171c;border:1px solid #26262e;border-radius:16px;overflow:hidden;margin-bottom:26px}
+.rail{font-size:1.15rem;margin:26px 0 16px;color:#1c1a22;border-left:4px solid #ff2e88;padding-left:10px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:20px;background:#fff5fa;border:1px solid #ffd6ea;border-radius:16px;overflow:hidden;margin-bottom:26px}
 .hero img{width:100%;height:100%;object-fit:cover;min-height:280px}
 .hero .hx{padding:22px;display:flex;flex-direction:column;gap:10px;justify-content:center}
 .chip{display:inline-block;background:#ff2e88;color:#fff;font-size:.7rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:4px 10px;border-radius:999px;align-self:flex-start}
 .chip.solid{align-self:flex-start}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
-.card{background:#17171c;border:1px solid #26262e;border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card{background:#fff;border:1px solid #f3e2ef;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{box-shadow:0 8px 24px rgba(255,46,136,.14);transform:translateY(-2px)}
 .card img{width:100%;aspect-ratio:16/10;object-fit:cover}
 .card .c-in{padding:14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card h3{font-size:1rem;line-height:1.35;color:#fff}
-.card p{color:#a4a2b3;font-size:.85rem;flex:1}
-time{color:#7a7889;font-size:.75rem}
-.hero h3{font-size:1.5rem;line-height:1.25}
-.hero p{color:#c9c7d4;font-size:.95rem}
-.band{margin:34px 0 10px;background:linear-gradient(135deg,#1b0d16,#17171c);border:1px solid #33203c;border-radius:16px;padding:26px;text-align:center}
-.band h2{color:#fff;margin-bottom:6px}
-.band p{color:#a4a2b3;max-width:520px;margin:0 auto 14px}
+.card h3{font-size:1rem;line-height:1.35;color:#1c1a22}
+.card p{color:#6f6d7a;font-size:.85rem;flex:1}
+time{color:#9a98a6;font-size:.75rem}
+.hero h3{font-size:1.5rem;line-height:1.25;color:#1c1a22}
+.hero p{color:#3d3b47;font-size:.95rem}
+.band{margin:34px 0 10px;background:linear-gradient(135deg,#fff0f8,#ffe4f2);border:1px solid #ffd6ea;border-radius:16px;padding:26px;text-align:center}
+.band h2{color:#1c1a22;margin-bottom:6px}
+.band p{color:#6f6d7a;max-width:520px;margin:0 auto 14px}
 .btn{display:inline-block;background:#ff2e88;color:#fff;font-weight:700;padding:10px 22px;border-radius:999px}
-footer.site{border-top:1px solid #26262e;margin-top:44px;padding:26px 0 40px;color:#7a7889;font-size:.85rem}
+.btn:hover{background:#e01f74}
+footer.site{border-top:1px solid #f3e2ef;margin-top:44px;padding:26px 0 40px;color:#9a98a6;font-size:.85rem}
 .f-links{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:10px}
-.f-links a{color:#a4a2b3;font-weight:600}
+.f-links a{color:#6f6d7a;font-weight:600}
 .f-links a:hover{color:#ff2e88}
 .f-note{text-align:center;max-width:560px;margin:0 auto;line-height:1.6}
 article.art{max-width:720px;margin:0 auto;padding:30px 18px 20px}
-article.art h1{font-size:1.9rem;line-height:1.25;margin:12px 0 8px;color:#fff}
-article.art .dek{color:#c9c7d4;font-size:1.05rem;margin-bottom:10px}
-.meta{color:#7a7889;font-size:.85rem;margin-bottom:18px}
+article.art h1{font-size:1.9rem;line-height:1.25;margin:12px 0 8px;color:#1c1a22}
+article.art .dek{color:#3d3b47;font-size:1.05rem;margin-bottom:10px}
+.meta{color:#9a98a6;font-size:.85rem;margin-bottom:18px}
 .meta b{color:#ff2e88}
 article.art .aimg{width:100%;border-radius:14px;margin-bottom:20px}
-article.art p.body{color:#dcd9e6;font-size:1.02rem;margin-bottom:16px}
+article.art p.body{color:#3d3b47;font-size:1.02rem;margin-bottom:16px}
 .followrow{display:flex;gap:10px;margin:24px 0}
-.followrow a{border:1px solid #33323e;color:#f4f2f7;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.85rem}
+.followrow a{border:1px solid #e9d8e6;color:#1c1a22;padding:9px 18px;border-radius:999px;font-weight:600;font-size:.85rem}
 .followrow a:hover{border-color:#ff2e88;color:#ff2e88}
 h3.more{margin:30px 0 14px;border-left:4px solid #ff2e88;padding-left:10px}
 .pagehead{max-width:1060px;margin:0 auto;padding:30px 18px 4px}
-.pagehead h1{font-size:1.6rem}
-.pagehead p{color:#a4a2b3;margin-top:4px}
+.pagehead h1{font-size:1.6rem;color:#1c1a22}
+.pagehead p{color:#6f6d7a;margin-top:4px}
 .static{max-width:680px;margin:0 auto;padding:30px 18px}
-.static h1{font-size:1.7rem;margin-bottom:14px;color:#fff}
-.static h2{font-size:1.05rem;margin:20px 0 6px;color:#fff}
-.static p{color:#c9c7d4;margin-bottom:12px}
+.static h1{font-size:1.7rem;margin-bottom:14px;color:#1c1a22}
+.static h2{font-size:1.05rem;margin:20px 0 6px;color:#1c1a22}
+.static p{color:#3d3b47;margin-bottom:12px}
 .static a{color:#ff2e88;font-weight:600}
 .sbox{display:flex;gap:10px;max-width:520px;margin:20px auto}
-.sbox input{flex:1;background:#17171c;border:1px solid #33323e;border-radius:999px;padding:12px 18px;color:#f4f2f7;font-size:1rem;outline:none}
+.sbox input{flex:1;background:#fff;border:1px solid #e9d8e6;border-radius:999px;padding:12px 18px;color:#1c1a22;font-size:1rem;outline:none}
 .sbox input:focus{border-color:#ff2e88}
 @media(max-width:760px){
  .hero{grid-template-columns:1fr}
@@ -135,8 +138,11 @@ CATS = [("Music","Music stories, drops and moments."),
         ("Culture","The moments everyone will be talking about.")]
 
 def page(title, desc, og_img, path, body_html, active):
+    t = title if title.startswith("Pop Beacon Daily") else f"{title} | Pop Beacon Daily"
     og = f'\n<meta property="og:title" content="{esc(title)}">\n<meta property="og:description" content="{esc(desc)}">\n<meta property="og:url" content="{BASE}{path}">\n<meta property="og:type" content="website">'
     if og_img: og += f'\n<meta property="og:image" content="{og_img}">'
+    tw = f'\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="{esc(title)}">\n<meta name="twitter:description" content="{esc(desc)}">'
+    if og_img: tw += f'\n<meta name="twitter:image" content="{og_img}">'
     navlinks = [("Home","/"),("Music","/category/music.html"),("Charts","/category/charts.html"),("Sports","/category/sports.html"),("Politics","/category/politics.html"),("Culture","/category/culture.html"),("Search","/search.html"),("Newsletter","/newsletter.html")]
     nav = "".join(f'<a href="{u}" class="{"on" if l==active else ""}">{l}</a>' for l,u in navlinks)
     return f"""<!DOCTYPE html>
@@ -144,8 +150,9 @@ def page(title, desc, og_img, path, body_html, active):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)} | Pop Beacon Daily</title>
-<meta name="description" content="{esc(desc)}">{og}
+<title>{esc(t)}</title>
+<meta name="description" content="{esc(desc)}">{og}{tw}
+<link rel="alternate" type="application/rss+xml" title="Pop Beacon Daily" href="/rss.xml">
 <link rel="icon" href="/img/favicon-32.png">
 <link rel="apple-touch-icon" href="/img/apple-touch.png">
 <style>{CSS}</style>
@@ -158,7 +165,7 @@ def page(title, desc, og_img, path, body_html, active):
 <nav class="main"><div class="wrap">{nav}</div></nav>
 {body_html}
 <footer class="site"><div class="wrap">
-<div class="f-links"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/advertise.html">Advertise</a><a href="/privacy.html">Privacy</a><a href="/search.html">Search</a><a href="/newsletter.html">Newsletter</a></div>
+<div class="f-links"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/advertise.html">Advertise</a><a href="/privacy.html">Privacy</a><a href="/search.html">Search</a><a href="/newsletter.html">Newsletter</a><a href="/rss.xml">RSS</a></div>
 <div class="f-note">Celebrity news, charts &amp; cultural updates, daily.<br>Pop Beacon Daily is not affiliated with the artists we cover. &copy; 2026 Pop Beacon Daily</div>
 </div></footer>
 </body></html>"""
@@ -175,7 +182,7 @@ home = f"""<div class="wrap">
 <div class="grid">{grid}</div>
 <section class="band"><h2>The Daily Beacon</h2><p>Celebrity news, charts and cultural updates, delivered to your inbox every day. No noise, just the signal.</p><a class="btn" href="/newsletter.html">Get the newsletter</a></section>
 </div>"""
-open(f"{OUT}/index.html","w").write(page("Pop Beacon Daily","Celebrity news, charts and cultural updates, delivered daily. A beacon in the noise.",f"{BASE}/img/lockup.png","/",home,"Home"))
+open(f"{OUT}/index.html","w").write(page("Pop Beacon Daily","Celebrity news, charts and cultural updates, delivered daily. A beacon in the noise.",f"{BASE}/img/og-default.jpg","/",home,"Home"))
 
 # Article pages
 for i,a in enumerate(ARTICLES):
@@ -194,14 +201,14 @@ for i,a in enumerate(ARTICLES):
 <h3 class="more">More from the beacon</h3>
 <div class="grid">{more}</div>
 </article>"""
-    open(f"{OUT}/articles/{a['slug']}.html","w").write(page(a["title"],a["dek"],f"{BASE}/img/{a['img']}",f"/articles/{a['slug']}.html",art,""))
+    open(f"{OUT}/articles/{a['slug']}.html","w").write(page(a["title"],a["dek"],f"{BASE}/og/{a['slug']}.jpg",f"/articles/{a['slug']}.html",art,""))
 
 # Category pages
 for cat,cdesc in CATS:
     items = [a for a in ARTICLES if a["cat"]==cat]
     g = "".join(card(a) for a in items)
     ph = f'<div class="pagehead"><h1>{cat}</h1><p>{cdesc}</p></div><div class="wrap"><div class="grid" style="margin-top:16px">{g}</div></div>'
-    open(f"{OUT}/category/{cat.lower()}.html","w").write(page(f"{cat} news",cdesc,f"{BASE}/img/lockup.png",f"/category/{cat.lower()}.html",ph,cat))
+    open(f"{OUT}/category/{cat.lower()}.html","w").write(page(f"{cat} news",cdesc,f"{BASE}/img/og-default.jpg",f"/category/{cat.lower()}.html",ph,cat))
 
 # Search index
 idx = [dict(slug=a["slug"],title=a["title"],dek=a["dek"],cat=a["cat"],date=a["date"],body=" ".join(a["body"])) for a in ARTICLES]
@@ -223,15 +230,17 @@ const hits=PB_INDEX.filter(a=>(a.title+' '+a.dek+' '+a.cat+' '+a.body).toLowerCa
 res.innerHTML=hits.map(card).join('');empty.style.display=hits.length?'none':'block'}
 q.addEventListener('input',run);run();
 </script>"""
-open(f"{OUT}/search.html","w").write(page("Search","Search every Pop Beacon Daily story.",f"{BASE}/img/lockup.png","/search.html",search_html,"Search"))
+open(f"{OUT}/search.html","w").write(page("Search","Search every Pop Beacon Daily story.",f"{BASE}/img/og-default.jpg","/search.html",search_html,"Search"))
 
 newsletter = """<div class="pagehead"><h1>The Daily Beacon</h1><p>Celebrity news, charts and cultural updates, delivered to your inbox every day.</p></div>
 <div class="static" style="text-align:center;max-width:560px">
 <p>Every day, one email with the stories that matter: the breaking moments, the chart moves and the conversation everyone is having. No noise, just the signal.</p>
-<p style="color:#7a7889;font-size:.85rem">Free forever. Unsubscribe anytime.</p>
-<div id="tally-embed"><!-- TALLY EMBED --></div>
+<p style="color:#ff2e88;font-weight:700;font-size:.95rem">Lands in your inbox every morning between 7:30 and 8:30am ET.</p>
+<p style="color:#9a98a6;font-size:.85rem">Free forever. Unsubscribe anytime.</p>
+<iframe data-tally-src="https://tally.so/r/5X2kob?transparentBackground=1&amp;hideTitle=1&amp;hideEventLog=1" loading="lazy" width="100%" height="660" frameborder="0" marginheight="0" marginwidth="0" title="The Daily Beacon signup"></iframe>
+<script src="https://tally.so/widgets/embed.js" async></script>
 </div>"""
-open(f"{OUT}/newsletter.html","w").write(page("Newsletter","Get the Daily Beacon: Pop Beacon Daily's newsletter.",f"{BASE}/img/lockup.png","/newsletter.html",newsletter,"Newsletter"))
+open(f"{OUT}/newsletter.html","w").write(page("Newsletter","Get the Daily Beacon: Pop Beacon Daily's newsletter.",f"{BASE}/img/og-default.jpg","/newsletter.html",newsletter,"Newsletter"))
 
 about = """<div class="static">
 <h1>About Pop Beacon Daily</h1>
@@ -241,14 +250,14 @@ about = """<div class="static">
 <p>We post as stories break on <a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">X</a>, <a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/popbeacondaily" target="_blank" rel="noopener">Facebook</a>.</p>
 <p>Pop Beacon Daily is not affiliated with the artists we cover.</p>
 </div>"""
-open(f"{OUT}/about.html","w").write(page("About","About Pop Beacon Daily: a beacon in the noise.",f"{BASE}/img/lockup.png","/about.html",about,""))
+open(f"{OUT}/about.html","w").write(page("About","About Pop Beacon Daily: a beacon in the noise.",f"{BASE}/img/og-default.jpg","/about.html",about,""))
 
 contact = """<div class="static">
 <h1>Contact</h1>
 <p>For press, partnerships and general inquiries: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
 <p>You can also find us on <a href="https://x.com/popbeacondaily" target="_blank" rel="noopener">X</a>, <a href="https://www.instagram.com/popbeacondaily/" target="_blank" rel="noopener">Instagram</a> and <a href="https://www.facebook.com/popbeacondaily" target="_blank" rel="noopener">Facebook</a>.</p>
 </div>"""
-open(f"{OUT}/contact.html","w").write(page("Contact","Contact Pop Beacon Daily: press@popbeacondaily.com",f"{BASE}/img/lockup.png","/contact.html",contact,""))
+open(f"{OUT}/contact.html","w").write(page("Contact","Contact Pop Beacon Daily: press@popbeacondaily.com",f"{BASE}/img/og-default.jpg","/contact.html",contact,""))
 
 adv = """<div class="static">
 <h1>Advertise</h1>
@@ -256,7 +265,7 @@ adv = """<div class="static">
 <p>We offer story placements, sponsored posts and newsletter sponsorships.</p>
 <p>For rates and the media kit: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
 </div>"""
-open(f"{OUT}/advertise.html","w").write(page("Advertise","Advertise with Pop Beacon Daily.",f"{BASE}/img/lockup.png","/advertise.html",adv,""))
+open(f"{OUT}/advertise.html","w").write(page("Advertise","Advertise with Pop Beacon Daily.",f"{BASE}/img/og-default.jpg","/advertise.html",adv,""))
 
 priv = """<div class="static">
 <h1>Privacy</h1>
@@ -266,8 +275,52 @@ priv = """<div class="static">
 <p><b>Contact.</b> If you email us, we keep the conversation on file so we can reply. Questions: <a href="mailto:press@popbeacondaily.com">press@popbeacondaily.com</a></p>
 <p><i>Last updated December 22, 2026.</i></p>
 </div>"""
-open(f"{OUT}/privacy.html","w").write(page("Privacy","Privacy policy for Pop Beacon Daily.",f"{BASE}/img/lockup.png","/privacy.html",priv,""))
+open(f"{OUT}/privacy.html","w").write(page("Privacy","Privacy policy for Pop Beacon Daily.",f"{BASE}/img/og-default.jpg","/privacy.html",priv,""))
 
 print("pages written:")
 import glob
 for f in sorted(glob.glob(OUT+"/**/*.html", recursive=True)): print(" ", f.replace(OUT+"/",""))
+
+# --- OG images (1200x630) ---
+from PIL import Image
+import os as _os
+_os.makedirs(f"{OUT}/og", exist_ok=True)
+def og_default():
+    c = Image.new("RGB",(1200,630),"#ffffff")
+    c.paste(Image.new("RGB",(1200,14),"#ff2e88"),(0,616))
+    lock = Image.open("lockup.png").convert("RGBA")
+    h = 470; w = int(lock.width*h/lock.height)
+    lock = lock.resize((w,h), Image.LANCZOS)
+    c.paste(lock,((1200-w)//2,(630-14-h)//2),lock)
+    c.save(f"{OUT}/img/og-default.jpg",quality=88)
+og_default()
+for a in ARTICLES:
+    im = Image.open(f"{OUT}/img/{a['img']}").convert("RGB")
+    w,h = im.size
+    th = int(w*630/1200)
+    if th <= h:
+        top = int((h-th)*0.25)
+        crop = im.crop((0,top,w,top+th))
+    else:
+        tw = int(h*1200/630)
+        left = (w-tw)//2
+        crop = im.crop((left,0,left+tw,h))
+    crop.resize((1200,630),Image.LANCZOS).save(f"{OUT}/og/{a['slug']}.jpg",quality=85)
+
+# --- RSS feed ---
+import datetime as _dt
+def rfc822(d):
+    return _dt.datetime.strptime(d,"%B %d, %Y").strftime("%a, %d %b %Y 12:00:00 +0000")
+items = "".join(
+  f'<item><title>{esc(a["title"])}</title><link>{BASE}/articles/{a["slug"]}.html</link>'
+  f'<guid isPermaLink="true">{BASE}/articles/{a["slug"]}.html</guid>'
+  f'<pubDate>{rfc822(a["date"])}</pubDate>'
+  f'<description>{esc(a["dek"])}</description>'
+  f'<category>{esc(a["cat"])}</category></item>'
+  for a in ARTICLES)
+rss = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0">\n<channel>\n'
+  '<title>Pop Beacon Daily</title>\n'
+  f'<link>{BASE}</link>\n'
+  '<description>Celebrity news, charts and cultural updates, delivered daily. A beacon in the noise.</description>\n'
+  '<language>en-us</language>\n' + items + '\n</channel>\n</rss>')
+open(f"{OUT}/rss.xml","w").write(rss)
