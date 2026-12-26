@@ -160,6 +160,8 @@ ARTICLES = [
   cat="Culture", date="December 22, 2026", img="rihanna-awge.jpg", credit="via WWD", source_url="",
   body=["Rihanna and A$AP Rocky lit up A$AP's AWGE holiday party in Los Angeles, matching each other in sleek all-black looks."]),
 ]
+from new_articles import NEWART
+ARTICLES = NEWART + ARTICLES
 
 CATS = [("Music","Music stories, drops and moments."),
         ("Charts","Chart moves and the numbers behind them."),
