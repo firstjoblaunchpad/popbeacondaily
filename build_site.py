@@ -152,7 +152,7 @@ ARTICLES = [
    "McEntee's response was measured: 'There's no campaign yet, but we welcome everyone.'"]),
  dict(slug="ben-shapiro-210000-youtube-subscribers", title="Ben Shapiro reportedly lost 210,000 YouTube subscribers in 2026",
   dek="Turning Point USA gained 2.8 million the same year as the right's online landscape keeps shifting.",
-  cat="Politics", date="December 22, 2026", img="ben-shapiro.jpg", credit="", source_url="",
+  cat="Politics", date="December 22, 2026", img="ben-shapiro.jpg", credit="photo: Wikimedia Commons", source_url="",
   body=["Ben Shapiro reportedly lost 210,000 YouTube subscribers in 2026, while Turning Point USA gained 2.8 million and Tucker Carlson added 710,000.",
    "His monthly views have also slid, from 177 million in March 2024 to 35 million in October 2026."]),
  dict(slug="rihanna-asap-rocky-awge-holiday-party", title="Rihanna and A$AP Rocky light up the AWGE holiday party",
