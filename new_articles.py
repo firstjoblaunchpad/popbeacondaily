@@ -106,4 +106,11 @@ NEWART = [
     body=['Rauw Alejandro is a dad: after months of rumors, he just shared the first photos of his baby boy with girlfriend Valeria Alejandra in a black-and-white Christmas post, per Billboard.', 'The post pulled 541,000 likes in 22 minutes. He kept it secret all year, which in 2026 might be the most impressive stat of all.']),
   dict(slug='clint-eastwood-dies-96', title='Clint Eastwood has died at 96', dek='The Dirty Harry and Unforgiven legend passed at his home in Carmel, his family confirms.', cat='Culture', date='December 22, 2026', img='clint-eastwood-dies-96.jpg', credit='via TMZ', source_url='https://x.com/popbeacondaily/status/2135559545258750014',
     body=['Clint Eastwood has passed away at 96, his family confirms. The Dirty Harry and Unforgiven legend died at his home in Carmel, California, TMZ reports.', 'Seventy years on screen, four Oscars behind the camera. Rest easy, cowboy.']),
+
+    dict(slug='blueface-mom-jaidyn-christmas-fight', title="Blueface's Mom Swings on Jaidyn Alexis in Christmas Livestream Fight",
+    dek="Karlissa Saffold threw hands with Jaidyn Alexis and Jaidyn's mom on Blueface's Christmas livestream.",
+    cat='Music', date='December 26, 2026', img='blueface-mom-jaidyn-christmas-fight.jpg', credit='via TMZ',
+    source_url='https://x.com/popbeacondaily/status/2136996092428562897',
+    body=["Blueface's Christmas livestream turned into a family brawl. TMZ reports his mother, Karlissa Saffold Harvey, swung on his ex Jaidyn Alexis and on Jaidyn's mother, Cieon, with the scuffle spilling off camera. Blueface stepped in, pulled his mom away and told her it's over, while Jaidyn threw down her Christmas tree as her mother tried to hold her back.",
+    "The moment landed weeks after Blueface's December 2 arrest in Beverly Hills on suspicion of domestic violence. Jaidyn later leaked texts calling the rapper and his mom 'disgusting,' while Karlissa insisted the pair had jumped her. Neither side has said much beyond the streams since."]),
 ]
