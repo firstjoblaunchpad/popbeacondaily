@@ -140,4 +140,17 @@ NEWART = [
       "It is his first substantial original release since 'Blonde' arrived in 2016, per InMusic, and fans flooded replies across X within minutes. No streaming release or album announcement has followed yet, but a Frank Ocean drop is never small news.",
       "Beacon Babes, is this the comeback we've been waiting for?!"
     ]),
+  dict(slug='frank-ocean-new-song',
+    title='Frank Ocean posts new song on Instagram',
+    dek="Nearly six minutes of music with a spoken intro from Taylor Russell, his first substantial original release since Blonde.",
+    cat='Music',
+    date='December 27, 2026',
+    img='frank-ocean-new-song.jpg',
+    credit='card via @popbeacondaily (X) · photo: Andras Ladocsi, Wikimedia Commons, CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2137147981019128032',
+    body=[
+      "Frank Ocean is back. On Saturday he posted a nearly six-minute song on his blonded Instagram account, and it opens with a spoken intro from actress Taylor Russell: 'Happy new year, merry Christmas, happy anniversary. Sorry I was late by the way. Sorry I'm always late.'",
+      "It is his first substantial original release since 'Blonde' arrived in 2016, per InMusic, and fans flooded replies across X within minutes. No streaming release or album announcement has followed yet, but a Frank Ocean drop is never small news.",
+      "Beacon Babes, is this the comeback we've been waiting for?!"
+    ]),
 ]
