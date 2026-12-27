@@ -193,6 +193,17 @@ dict(slug='ariana-ricky-rekindled',
       "Alvarez is the man 'thank u, next' made famous, and the timing is hard to miss: People reported in June that Grande and Ethan Slater had split after almost three years together, and outlets pointed to Grande and Alvarez appearing together at the 'Focker In-Law' premiere in November, plus the tour lyric change to 'we always find our way back.' Neither Grande nor Alvarez has confirmed the relationship directly.",
       "Beacon Babes, are we rooting for round two?!"
     ]),
+  dict(slug='ye-bianca-wedding-film',
+    title="Ye shares the wedding film from his ceremony with Bianca Censori",
+    dek="Ye posted the roughly three-minute film from his Beverly Hills wedding celebration with Bianca Censori, captioned 'our wedding'.",
+    cat='Culture',
+    date='December 27, 2026',
+    img='ye-bianca-wedding-film.jpg',
+    credit='card via @popbeacondaily (X) · photo: gratefulboynuee, Wikimedia Commons, CC0',
+    source_url='https://x.com/popbeacondaily/status/2137268925188485270',
+    body=[
+      "Ye just gave the world the wedding. On Sunday he shared the film from his Beverly Hills ceremony with Bianca Censori, captioned 'our wedding', roughly three minutes after teasing 'excerpts' since Christmas Eve, per Billboard and TMZ.",
+      "The footage shows Ye in an all-white suit waiting under a spotlight as Censori walks down the aisle in a flowing veil; they kiss as red rose petals fall around them. Censori also posted her own clip, writing that she 'shed seven veils in homage to Inanna, the Sumerian goddess of love and war.' Ye has clarified the December celebration was their actual wedding, not a vow renewal, since the pair first married in December 2022.",
+      "Beacon Babes, does the film live up to the hype?!"
+    ]),
 ]
-
-
