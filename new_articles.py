@@ -166,4 +166,19 @@ NEWART = [
       "The aggregates tell a friendlier story: about 80% of critics on Rotten Tomatoes are positive, audiences sit at 81%, and opening-night moviegoers handed it a B on CinemaScore. Focus Features reportedly asked for one scene to be trimmed before release, which tells you how far it goes.",
       "Eggers' last Christmas opening, 'Nosferatu' in 2024, reportedly debuted to $21.6 million on its way to a $181 million worldwide run. This one arrived in 2,636 theaters, and whether word of mouth carries it through the holidays is the next chapter. Beacon Babes, are you seeing this one?!"
     ]),
+
+  dict(slug='the-body-cast-id-cover',
+    title="Netflix's 'The Body' cast lands the i-D cover",
+    dek="Sofia Wylie, Sara Boustany, Kristina Bogic, Geena Meszaros and Shirley Chen reunite for i-D a year after meeting on set in Toronto.",
+    cat='Culture',
+    date='December 27, 2026',
+    img='the-body-cast-id-cover.jpg',
+    credit='card via @popbeacondaily (X) · photo: Gage Skidmore, Wikimedia Commons, CC BY-SA 2.0',
+    source_url='https://x.com/popbeacondaily/status/2137214651092152581',
+    body=[
+      "Netflix's surprise horror hit 'The Body' just scored a fashion moment: the show's five stars, Sofia Wylie, Sara Boustany, Kristina Bogic, Geena Meszaros and Shirley Chen, are on the new cover of i-D, photographed by Emily Lipson. The magazine says it rounded up 'the Lions in real life' over a year after the cast first met on set in Toronto.",
+      "'The Body' premiered on Netflix November 11, and i-D describes it as 'a modern-day The Crucible' with 'the fashion of Mean Girls and the campy comedy of But I'm a Cheerleader.' The series, created by Quinn Shephard, follows a Catholic school dance team whose Halloween initiation goes badly wrong, and it has reportedly become one of Netflix's biggest new shows, with reports of tens of millions of views and a second season already ordered.",
+      "Beacon Babes, have you watched The Body yet?!"
+    ]),
 ]
+
