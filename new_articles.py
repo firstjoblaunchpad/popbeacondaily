@@ -180,5 +180,19 @@ NEWART = [
       "'The Body' premiered on Netflix November 11, and i-D describes it as 'a modern-day The Crucible' with 'the fashion of Mean Girls and the campy comedy of But I'm a Cheerleader.' The series, created by Quinn Shephard, follows a Catholic school dance team whose Halloween initiation goes badly wrong, and it has reportedly become one of Netflix's biggest new shows, with reports of tens of millions of views and a second season already ordered.",
       "Beacon Babes, have you watched The Body yet?!"
     ]),
+dict(slug='ariana-ricky-rekindled',
+    title="Ariana Grande drops new photos with ex Ricky Alvarez",
+    dek="Grande posted new photos with her 'thank u, next' ex Ricky Alvarez, one day after outlets reported the pair rekindled.",
+    cat='Culture',
+    date='December 27, 2026',
+    img='ariana-ricky-rekindled.jpg',
+    credit='card via @popbeacondaily (X) · photo: Barbie Simons, Wikimedia Commons, CC BY 3.0',
+    source_url='https://x.com/popbeacondaily/status/2137244152106557775',
+    body=[
+      "Ariana Grande just gave one of pop's most-referenced exes a soft comeback. On Sunday she shared new photos with Ricky Alvarez, the backup dancer she dated during her 2015 and 2016 Honeymoon Tour, one day after outlets including Just Jared reported the pair have rekindled.",
+      "Alvarez is the man 'thank u, next' made famous, and the timing is hard to miss: People reported in June that Grande and Ethan Slater had split after almost three years together, and outlets pointed to Grande and Alvarez appearing together at the 'Focker In-Law' premiere in November, plus the tour lyric change to 'we always find our way back.' Neither Grande nor Alvarez has confirmed the relationship directly.",
+      "Beacon Babes, are we rooting for round two?!"
+    ]),
 ]
+
 
