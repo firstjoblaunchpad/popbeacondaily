@@ -120,3 +120,4 @@ NEWART = [
     body=["Alabama Barker is giving fans a look at her music-industry childhood: in a new interview clip circulating on X, she recalls being introduced to 'the craziest things ever,' and says the first tour she went on was Lil Wayne, Nicki Minaj and Rick Ross, and that she grew up praying with Nicki.",
     "The timeline checks out. Her dad, Travis Barker, was on Lil Wayne's I Am Music II Tour back in 2011, with Minaj and Rick Ross on the bill, when Alabama was about five years old, and she has shown a childhood photo of the pair from that era before. The story lands days after her 21st birthday, which Travis and Kourtney Kardashian helped her kick off early on December 21."]),
 
+]
