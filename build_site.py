@@ -269,8 +269,68 @@ newsletter = """<div class="pagehead"><h1>The Daily Beacon</h1><p>Celebrity news
 <p>Every day, one email with the stories that matter: the breaking moments, the chart moves and the conversation everyone is having. No noise, just the signal.</p>
 <p style="color:#ff2e88;font-weight:700;font-size:.95rem">Lands in your inbox every morning between 7:30 and 8:30am ET.</p>
 <p style="color:#9a98a6;font-size:.85rem">Free forever. Unsubscribe anytime.</p>
-<iframe data-tally-src="https://tally.so/r/5X2kob?transparentBackground=1&amp;hideTitle=1&amp;hideEventLog=1" loading="lazy" width="100%" height="660" frameborder="0" marginheight="0" marginwidth="0" title="The Daily Beacon signup"></iframe>
-<script src="https://tally.so/widgets/embed.js" async></script>
+<!-- Zoho Campaigns Web-Optin: The Daily Beacon -->
+<script type="text/javascript" src="https://ma.zoho.com/js/optin.min.js" onload="setupSF('sf3z01eecf8b256d0df94be7fb5a4d7748d1e3c314218daac0c2842666c89dbdba1a','ZCFORMVIEW',false,'light',false,'undefined')"></script>
+<script type="text/javascript">
+function runOnFormSubmit_sf3z01eecf8b256d0df94be7fb5a4d7748d1e3c314218daac0c2842666c89dbdba1a(th){};
+</script>
+<style>
+.pbf{margin-top:12px;width:100%;display:block}
+#EMBED_FORM_EMAIL_LABEL,#EMBED_FORM_NAME_LABEL{border-radius:999px!important;border:1px solid #e9d8e6!important;background:#fff!important;color:#1c1a22!important;font-size:15px!important;padding:0 18px!important;height:50px!important;width:100%!important;box-sizing:border-box!important;outline:none!important;font-family:inherit!important}
+#EMBED_FORM_EMAIL_LABEL:focus,#EMBED_FORM_NAME_LABEL:focus{border-color:#ff2e88!important}
+#zcWebOptin{background:#ff2e88!important;color:#fff!important;border:0!important;border-radius:999px!important;height:50px!important;width:100%!important;font-size:15px!important;font-weight:700!important;cursor:pointer!important;font-family:inherit!important;margin-top:4px!important}
+.quick_form_26_css{width:100%!important;max-width:520px;margin:0 auto!important;border:0!important;background:none!important}
+</style>
+<div name="signupFormContainer">
+<div id="sf3z01eecf8b256d0df94be7fb5a4d7748d1e3c314218daac0c2842666c89dbdba1a" data-type="signupform">
+<div id="customForm">
+<div class="quick_form_26_css" style="background:transparent;border:0;width:100%;max-width:520px;margin:0 auto;font-family:inherit;overflow:visible" name="SIGNUP_BODY">
+<div style="text-align: center;">
+<div style="position: relative;">
+<div id="zc_SignupSuccess" style="display:none;position:absolute;margin-left:4%;width:90%;background-color:white;padding:3px;border:3px solid rgb(194,225,154);margin-top:10px;margin-bottom:10px;word-break:break-all">
+<table width="100%" cellpadding="0" cellspacing="0"><tbody><tr><td width="10%"><img class="successicon" src="https://ma.zoho.com/images/challengeicon.png" align="absmiddle"></td><td><span id="signupSuccessMsg" style="color:rgb(73,140,132);font-family:sans-serif;font-size:14px;word-break:break-word">&nbsp;&nbsp;Thank you for Signing Up!</span></td></tr></tbody></table>
+</div>
+</div>
+<form method="POST" id="zcampaignOptinForm" style="margin:0px; width:100%" action="https://zgnp-zngp.maillist-manage.com/weboptin.zc" target="_zcSignup">
+<div style="background-color:rgb(255,235,232);padding:10px;color:rgb(210,0,0);font-size:11px;margin:20px 10px;border:1px solid rgb(255,217,211);display:none" id="errorMsgDiv">Please correct the marked field(s) below.</div>
+<div class="pbf"><input type="text" name="CONTACT_EMAIL" id="EMBED_FORM_EMAIL_LABEL" placeholder="Email" style="border-radius:999px;border:1px solid #e9d8e6;background:#fff;color:#1c1a22;font-size:15px;padding:0 18px;height:50px;width:100%;box-sizing:border-box;outline:none"></div>
+<div class="pbf"><input type="text" name="LASTNAME" id="EMBED_FORM_NAME_LABEL" placeholder="Name" changetitem="SIGNUP_FORM_FIELD" style="border-radius:999px;border:1px solid #e9d8e6;background:#fff;color:#1c1a22;font-size:15px;padding:0 18px;height:50px;width:100%;box-sizing:border-box;outline:none"></div>
+<div class="pbf"><input type="button" style="text-align:center;background:#ff2e88;color:#fff;border:0;border-radius:999px;height:50px;width:100%;font-size:15px;font-weight:700;cursor:pointer;outline:none" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin" value="Join Now"></div>
+<input type="hidden" id="fieldBorder" value="">
+<input type="hidden" id="submitType" name="submitType" value="optinCustomView">
+<input type="hidden" id="emailReportId" name="emailReportId" value="">
+<input type="hidden" id="formType" name="formType" value="QuickForm">
+<input type="hidden" name="zx" id="cmpEuid" value="138c5d400">
+<input type="hidden" name="zcvers" value="3.0">
+<input type="hidden" name="oldListIds" id="allCheckedListIds" value="">
+<input type="hidden" name="mode" value="valueCreateView">
+<input type="hidden" id="zcld" name="zcld" value="11854ef0e619a5083">
+<input type="hidden" id="zctd" name="zctd" value="11854ef0e619a4f71">
+<input type="hidden" id="document_domain" value="">
+<input type="hidden" id="zc_Ur" value="zgnp-zngp.maillist-manage.com">
+<input type="hidden" id="new_optin_response_in" value="0">
+<input type="hidden" id="duplicate_optin_response_in" value="0">
+<input type="hidden" name="zc_trackCode" id="zc_trackCode" value="ZCFORMVIEW">
+<input type="hidden" name="zc_formIx" id="zc_formIx" value="3z01eecf8b256d0df94be7fb5a4d7748d1e3c314218daac0c2842666c89dbdba1a">
+<input type="hidden" id="viewFrom" value="URLACTION">
+<span style="display:none" id="dt_FIRST_NAME">1,false,1,First Name,2</span>
+<span style="display:none" id="dt_LAST_NAME">1,false,1,Last Name,2</span>
+<input type="hidden" id="signupFormType" value="QuickForm_Vertical">
+<div style="position:relative">
+<div id="zc_SignupSuccess" style="display:none;position:absolute;margin-left:4%;width:90%;background-color:white;padding:3px;border:3px solid rgb(194,225,154);margin-bottom:10px;word-break:break-all">
+<table width="100%" cellpadding="0" cellspacing="0"><tbody><tr><td width="10%"><img class="successicon" src="https://ma.zoho.com/images/challengeicon.png" align="absmiddle"></td><td><span id="signupSuccessMsg" style="color:rgb(73,140,132);font-family:sans-serif;font-size:14px;word-break:break-word">&nbsp;&nbsp;Thank you for Signing Up!</span></td></tr></tbody></table>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<div id="zcOptinOverlay" oncontextmenu="return false" style="display:none;text-align:center;background-color:rgb(0,0,0);opacity:0.5;z-index:100;position:fixed;width:100%;top:0px;left:0px;height:988px"></div>
+<div id="zcOptinSuccessPopup" style="display:none;z-index:9999;width:800px;height:40%;top:84px;position:fixed;left:26%;background-color:#EFEFEF;border-color:#E6E6E6;border-style:solid;border-width:1px;box-shadow:0 1px 10px #424242;padding:35px">
+<span style="position:absolute;top:-16px;right:-14px;z-index:99999;cursor:pointer" onclick="closeSuccessPopup()"><img src="https://campaigns.zoho.com/images/videoClose.png"></span>
+<div id="zcOptinSuccessPanel"></div>
+</div>
 </div>"""
 open(f"{OUT}/newsletter.html","w").write(page("Newsletter","Get the Daily Beacon: Pop Beacon Daily's newsletter.",f"{BASE}/img/og-default.jpg","/newsletter.html",newsletter,"Newsletter"))
 
