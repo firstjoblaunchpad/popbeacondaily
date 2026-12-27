@@ -206,4 +206,18 @@ dict(slug='ariana-ricky-rekindled',
       "The footage shows Ye in an all-white suit waiting under a spotlight as Censori walks down the aisle in a flowing veil; they kiss as red rose petals fall around them. Censori also posted her own clip, writing that she 'shed seven veils in homage to Inanna, the Sumerian goddess of love and war.' Ye has clarified the December celebration was their actual wedding, not a vow renewal, since the pair first married in December 2022.",
       "Beacon Babes, does the film live up to the hype?!"
     ]),
+
+  dict(slug='drake-wins-christmas-spotify-chart',
+    title="Drake wins Christmas week at No. 1 on Spotify's global artist chart",
+    dek="Back on top of the weekly global ranking after Ariana Grande's Christmas Eve daily-chart run.",
+    cat='Charts',
+    date='December 27, 2026',
+    img='drake-wins-christmas-spotify-chart.jpg',
+    credit='card via @popbeacondaily (X) · photo: The Come Up Show, Wikimedia Commons, CC BY 2.0',
+    source_url='https://x.com/popbeacondaily/status/2137303334566412419',
+    body=[
+      "Drake closed Christmas week at No. 1 on Spotify's weekly global artist chart, per Spotify Charts, the 6 God back on top just in time for the holidays.",
+      "The numbers behind it: Drake averaged roughly 146,000 daily streams on the weekly ranking, ahead of Taylor Swift (about 134,900) and Bad Bunny (roughly 134,100), per kworb's read of Spotify data. Ariana Grande did have her moment, topping the global daily chart on Christmas Eve itself, but the weekly crown stayed with Drake, who also held the US daily lead that day.",
+      "Beacon Babes, who had the most streams in your Spotify Wrapped this year?!"
+    ]),
 ]
