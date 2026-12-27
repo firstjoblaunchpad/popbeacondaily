@@ -220,4 +220,18 @@ dict(slug='ariana-ricky-rekindled',
       "The numbers behind it: Drake averaged roughly 146,000 daily streams on the weekly ranking, ahead of Taylor Swift (about 134,900) and Bad Bunny (roughly 134,100), per kworb's read of Spotify data. Ariana Grande did have her moment, topping the global daily chart on Christmas Eve itself, but the weekly crown stayed with Drake, who also held the US daily lead that day.",
       "Beacon Babes, who had the most streams in your Spotify Wrapped this year?!"
     ]),
+
+  dict(slug='bts-swim-billion-streams',
+    title="BTS' 'Swim' is the only 2026 release to hit a billion Spotify streams",
+    dek="The Arirang lead single crossed 1B streams this week; the album opened with 641K first-week units.",
+    cat='Charts',
+    date='December 27, 2026',
+    img='bts-swim-billion-streams.jpg',
+    credit='card via @popbeacondaily (X) · photo: Bluntjobs, Wikimedia Commons, CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2137328945184010331',
+    body=[
+      "BTS just made chart history again: 'Swim', the lead single from their sixth Korean-language album 'Arirang', has crossed one billion streams on Spotify, the only song released in 2026 to reach the mark, per tracker figures reported around the milestone.",
+      "The rollout was a tear: a #1 debut on the Billboard Hot 100, 100 million streams in its first eight days, the fastest song of 2026 to that mark, and 'Arirang' opened at No. 1 on the Billboard 200 with 641,000 first-week units, 532K of them pure sales. Spotify Wrapped ranked 'Swim' as the year's No. 5 global song, and Billboard named it the highest-charting K-pop entry on its 100 Best Songs of 2026 list.",
+      "Beacon Babes, is 'Swim' your song of the year?!"
+    ]),
 ]
