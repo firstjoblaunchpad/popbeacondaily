@@ -153,4 +153,17 @@ NEWART = [
       "It is his first substantial original release since 'Blonde' arrived in 2016, per InMusic, and fans flooded replies across X within minutes. No streaming release or album announcement has followed yet, but a Frank Ocean drop is never small news.",
       "Beacon Babes, is this the comeback we've been waiting for?!"
     ]),
+  dict(slug='werwulf-critics-depraved',
+    title="Critics call Robert Eggers' 'Werwulf' depraved; audiences rate it 81% anyway",
+    dek="The Middle-English werewolf horror opened Christmas Day to split reviews: one star from The Telegraph, about 80% fresh on Rotten Tomatoes and a B CinemaScore.",
+    cat='Culture',
+    date='December 27, 2026',
+    img='werwulf-critics-depraved.jpg',
+    credit='card via @popbeacondaily (X) · photo: LucaFazPhoto, Wikimedia Commons, CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2137182851322003675',
+    body=[
+      "Robert Eggers' 'Werwulf' opened in theaters on Christmas Day, and the reaction split right down the middle. The R-rated medieval werewolf horror stars Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp, runs almost entirely in period-accurate Middle English, and early critic reactions ranged from acclaim for its extremes to a one-star takedown branding it 'a rank orgy of medieval misery.'",
+      "The aggregates tell a friendlier story: about 80% of critics on Rotten Tomatoes are positive, audiences sit at 81%, and opening-night moviegoers handed it a B on CinemaScore. Focus Features reportedly asked for one scene to be trimmed before release, which tells you how far it goes.",
+      "Eggers' last Christmas opening, 'Nosferatu' in 2024, reportedly debuted to $21.6 million on its way to a $181 million worldwide run. This one arrived in 2,636 theaters, and whether word of mouth carries it through the holidays is the next chapter. Beacon Babes, are you seeing this one?!"
+    ]),
 ]
