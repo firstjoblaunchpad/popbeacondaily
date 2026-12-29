@@ -234,4 +234,17 @@ dict(slug='ariana-ricky-rekindled',
       "The rollout was a tear: a #1 debut on the Billboard Hot 100, 100 million streams in its first eight days, the fastest song of 2026 to that mark, and 'Arirang' opened at No. 1 on the Billboard 200 with 641,000 first-week units, 532K of them pure sales. Spotify Wrapped ranked 'Swim' as the year's No. 5 global song, and Billboard named it the highest-charting K-pop entry on its 100 Best Songs of 2026 list.",
       "Beacon Babes, is 'Swim' your song of the year?!"
     ]),
+  dict(slug='glorilla-rap-fans-too-sensitive',
+    title="GloRilla says rap fans are too sensitive to keep artists authentic",
+    dek="She says people are 'waiting to cancel somebody,' so she is sitting on her stash until it feels right.",
+    cat='Music',
+    date='December 29, 2026',
+    img='glorilla-rap-fans-too-sensitive.jpg',
+    credit='card via @popbeacondaily (X) · photo: Cameron Woods, Wikimedia Commons, CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2137847238294380917',
+    body=[
+      "GloRilla thinks the rap internet has gotten a little too safe. In a new interview clip circulating on X, she says fans have become so sensitive that people are 'waiting to cancel somebody,' and she admits she does not always know what to put out because of it, per Complex.",
+      "Her plan anyway: keep it moving. She says she has been sitting on a stash of music and plans to release it when the time is right, with her sophomore album reportedly targeted for 2027. Her verdict on how it all lands: 'if it work, it work; if it don't, it don't.'",
+      "Censorship by way of the comment section, basically. Beacon Babes, is the timeline too sensitive for real music?!"
+    ]),
 ]
