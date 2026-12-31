@@ -163,6 +163,12 @@ ARTICLES = [
 from new_articles import NEWART
 ARTICLES = NEWART + ARTICLES
 
+import datetime as _dtsort
+def _dkey(a):
+    try: return _dtsort.datetime.strptime(a['date'], "%B %d, %Y")
+    except Exception: return _dtsort.datetime.min
+ARTICLES.sort(key=_dkey, reverse=True)
+
 CATS = [("Music","Music stories, drops and moments."),
         ("Charts","Chart moves and the numbers behind them."),
         ("Sports","Sports stories with a pop culture hook."),
