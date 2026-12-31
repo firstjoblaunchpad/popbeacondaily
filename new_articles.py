@@ -718,4 +718,17 @@ dict(slug='ariana-ricky-rekindled',
       "The news drew congratulations from Andy Cohen, Patti Stanger and former RHOC co-star Shannon Beador within hours.",
       "Beacon Babes, will Bravo film the wedding?!"]),
 
-]
+
+  dict(slug='caleb-mcdaniel-another-kenzie',
+    title="Love Island USA fans clock Caleb McDaniel's type, down to the same name",
+    dek="After villa ex Kenzie Annis, a new TikTok with blonde creator Kenzie has fans saying his type goes down to the name.",
+    cat='Culture',
+    date='December 31, 2026',
+    img='caleb-mcdaniel-another-kenzie.jpg',
+    credit='photo: TikTok @kenziiihope / fan post',
+    source_url='https://x.com/popbeacondaily/status/2138648513827270772',
+    body=[
+      "Love Island USA fans are clocking Caleb McDaniel's type, and they say it goes down to the name. After he was coupled with Kenzie Annis in the villa, a new TikTok with blonde creator Kenzie (@kenziiihope) has fans saying he does not play about his type.",
+      "The clip, shared widely by fan accounts on X, pulled in tens of thousands of likes within a day. Neither Caleb nor Kenzie has confirmed they are dating, and no official statement has come out yet.",
+      "Caleb was coupled with Mackenzie 'Kenzie' Annis on Love Island USA season 8 and was later paired with Jaiden Bacciocco before being dumped from the villa on July 3.",
+      "Beacon Babes, coincidence or does Caleb absolutely have a type?!"]),]
