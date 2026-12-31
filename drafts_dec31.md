@@ -49,3 +49,16 @@ X caption (283 chars, trim to 280 at post time):
 beacon babes, andy cohen is engaged?! he proposed to kevin sobieski with a beachside sunset pic captioned 'we're engaged!' the wwhl host, 58, met kevin, 42, at a hamptons 4th of july party in 2025. lindsay lohan is already congratulating. follow @popbeacondaily for the daily pop tea
 
 FB caption: Happy New Year's Eve surprise, fam?! Andy Cohen just announced he's ENGAGED to Kevin Sobieski — beachside sunset proposal, captioned "We're engaged!" They met at a Hamptons 4th of July party in 2025 and went red carpet official this summer. Congrats poured in from Lindsay Lohan, Heather Dubrow, Austen Kroll and Kyle Cooke. What do the babes think: is this the softest Andy Cohen plot twist ever?! Drop your congrats below!
+
+
+## STAGED: Stranger Things finale tonight (ready for 4pm/6pm fire, X post pending login)
+- article LIVE: https://popbeacondaily.com/articles/stranger-things-finale-tonight.html (commit d052b0c)
+- X pics: /workspace/pb_media/millie2025.png (Millie Bobby Brown, ST5 red carpet) + /workspace/pb_media/caleb2025.png (Caleb McLaughlin) - 2 different people
+- X caption (<=280 OK):
+beacon babes, tonight's the night?! the stranger things finale drops 8pm et on netflix — 2 hours to say goodbye to hawkins after a decade. it's also on 500+ big screens, a first for the show. watching live or dodging spoilers? follow @popbeacondaily for the daily pop tea
+- FB caption for Onai's branded card (he posts FB himself):
+beacon babes, tonight's the night 🔥 The Stranger Things series finale drops TONIGHT at 8pm ET on Netflix — 2 hours and 5 minutes to say goodbye to Hawkins after a decade of Demogorgons, Vecna and Eggos.
+
+And it's not just streaming: the finale is also playing in 500+ theaters across the US and Canada tonight and tomorrow — the first episode in the show's history to hit the big screen. AMC, Regal, Cinemark and Alamo Drafthouse are all in, and showtimes are going fast.
+
+Volume 2 dropped Christmas Day, so it's just you, the finale and 2 hours of Hawkins left. Are you watching live tonight or hiding from spoilers until the weekend?! 👩‍💻
