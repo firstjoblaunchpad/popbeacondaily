@@ -711,7 +711,7 @@ dict(slug='ariana-ricky-rekindled',
     date='December 31, 2026',
     img='vicki-gunvalson-engaged-michael-smith.jpg',
     credit='photo: Page Six',
-    source_url='https://x.com/popbeacondaily/status/2138639026022240321',
+    source_url='https://x.com/popbeacondaily/status/2138640348377145561',
     body=[
       "Vicki Gunvalson is starting 2027 with a ring on it. The Real Housewives of Orange County OG announced she is engaged to boyfriend Michael Smith, posting the news on Instagram with the caption 'And that's a wrap on 2026... with the ultimate WOO HOO moment! I said YES!'",
       "People reports the couple has been dating for about four years after going public in 2022. This is Vicki's fourth engagement and third trip down the aisle, following marriages to Michael Wolfsmith and Donn Gunvalson and an engagement to Steve Lodge that ended in 2021.",
