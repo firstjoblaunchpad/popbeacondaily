@@ -731,4 +731,19 @@ dict(slug='ariana-ricky-rekindled',
       "Love Island USA fans are clocking Caleb McDaniel's type, and they say it goes down to the name. After he was coupled with Kenzie Annis in the villa, a new TikTok with blonde creator Kenzie (@kenziiihope) has fans saying he does not play about his type.",
       "The clip, shared widely by fan accounts on X, pulled in tens of thousands of likes within a day. Neither Caleb nor Kenzie has confirmed they are dating, and no official statement has come out yet.",
       "Caleb was coupled with Mackenzie 'Kenzie' Annis on Love Island USA season 8 and was later paired with Jaiden Bacciocco before being dumped from the villa on July 3.",
-      "Beacon Babes, coincidence or does Caleb absolutely have a type?!"]),]
+      "Beacon Babes, coincidence or does Caleb absolutely have a type?!"]),
+
+  dict(slug='john-legend-father-ronald-stephens',
+    title="John Legend mourns his father Ronald Lamar Stephens at 77",
+    dek="He held his dad's hand as he passed and says he 'can't remember crying so much in my life.'",
+    cat='Music',
+    date='December 31, 2026',
+    img='john-legend-father-ronald-stephens.jpg',
+    credit='photo: via Wikimedia Commons',
+    source_url='https://x.com/popbeacondaily/status/2138670605192896845',
+    body=[
+      "Heartbreaking morning in the Legend house: John Legend announced his father, Ronald Lamar Stephens, passed away at 77. The singer paid tribute on Instagram, writing 'I can't remember crying so much in my life. Last night, I held the hand of my beautiful, beloved father, Ronald Lamar Stephens, as he left this life,' per TMZ.",
+      "Legend called his dad 'the coolest person I've known,' a 'man of deep faith' and 'unfailingly inquisitive and open-minded.' Ronald spent most of his working life as a United Auto Worker building semi-trucks on an assembly line, and Legend says once he left the day job he was a full renaissance man: fixed cars, tailored his own suits, designed and embroidered furniture, and filled the family home with art and music.",
+      "The loss lands just days after John celebrated his 48th birthday on December 28, and about six months after Chrissy Teigen lost her own dad. Michael Buble, Chance the Rapper, Josh Groban and Gabrielle Union are already sending condolences. Sending the whole Legend family love.",
+      "Beacon Babes, drop a heart for the Legend family?!"]),
+]
