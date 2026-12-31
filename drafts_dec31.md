@@ -37,3 +37,15 @@ Unknown-subject X ids to read: 2137903557680484557, 2137950709085515944, 2138086
 10. titanic-doomsday-box-office — X 2138388337647907149: "beacon babes, titanic just got knocked out of the domestic box office top 10 for the first time in nearly 29 years?! avengers: doomsday hit $681.4M in 12 days, sailing past titanic's $674.4M lifetime. leo's ship sank for real this time" MEDIA Ha0Us0pXsAAyNJv + Ha0Us0jX0AAMoWo (2 pics).
 11. depp-pirates-6-talks — X 2138367115191009440: "beacon babes, johnny depp is in talks to return as jack sparrow in pirates 6?! but the twist: margot robbie leads the reboot and jack is 'tertiary but essential' now. bruckheimer confirmed talks and a screenplay is moving. would you watch pirates without jack at the wheel?" MEDIA Ha0BQ4SWAAAJra- + Ha0BQ4EXsAAi_u9 (2 pics, Wikimedia).
 12. ken-carson-underground-rappers — X 2138338627125989849: "beacon babes, ken carson told the underground rappers to look up his stats?! 'they all 23+ with no hits, it's sad.' posted it, deleted it, doubled down when a fan pushed back. bonus: he's producing on lil uzi vert's next album (via XXL) 📷 via Wikimedia Commons, cropped" MEDIA HaznitVWwAAzFap.
+
+
+## Andy Cohen engaged (Dec 31, ~1:50pm ET)
+- STATUS: verified via TMZ + People; article LIVE https://popbeacondaily.com/articles/andy-cohen-engaged-kevin-sobieski.html (commit f77df79)
+- X post BLOCKED: browser logged out of x.com; saved password login reached the authenticator-code (2FA) step and no code is available without Onai. Dedupe search NOT run yet (needs login). Post the caption below right after the login is restored + dedupe search runs.
+- PIC: single photo acceptable — img/andy-cohen-engaged-kevin-sobieski.jpg (White House / Wikimedia Commons, Andy at WWHL desk). No usable Kevin Sobieski photo on Commons, so no 2-person pair.
+- FB package (Onai posts FB himself): branded dark card, headline "ANDY COHEN IS ENGAGED", sub "beachside sunset proposal for Kevin Sobieski, 'We're engaged!'"; FB caption below ends with engagement question.
+
+X caption (283 chars, trim to 280 at post time):
+beacon babes, andy cohen is engaged?! he proposed to kevin sobieski with a beachside sunset pic captioned 'we're engaged!' the wwhl host, 58, met kevin, 42, at a hamptons 4th of july party in 2025. lindsay lohan is already congratulating. follow @popbeacondaily for the daily pop tea
+
+FB caption: Happy New Year's Eve surprise, fam?! Andy Cohen just announced he's ENGAGED to Kevin Sobieski — beachside sunset proposal, captioned "We're engaged!" They met at a Hamptons 4th of July party in 2025 and went red carpet official this summer. Congrats poured in from Lindsay Lohan, Heather Dubrow, Austen Kroll and Kyle Cooke. What do the babes think: is this the softest Andy Cohen plot twist ever?! Drop your congrats below!
