@@ -62,3 +62,14 @@ beacon babes, tonight's the night 🔥 The Stranger Things series finale drops T
 And it's not just streaming: the finale is also playing in 500+ theaters across the US and Canada tonight and tomorrow — the first episode in the show's history to hit the big screen. AMC, Regal, Cinemark and Alamo Drafthouse are all in, and showtimes are going fast.
 
 Volume 2 dropped Christmas Day, so it's just you, the finale and 2 hours of Hawkins left. Are you watching live tonight or hiding from spoilers until the weekend?! 👩‍💻
+
+
+STAGED 4pm fire: Clint Eastwood death certificate (ready for X, pending login)
+X caption:
+beacon babes, clint eastwood's ashes won't rest in a cemetery?! the death certificate obtained by tmz shows he was cremated dec 23, a day after he died at 96, and his ashes go to his business manager in carmel. does the legend deserve a bigger goodbye?! follow @popbeacondaily
+
+FB caption (Onai posts FB):
+THE FINAL RESTING PLACE OF CLINT EASTWOOD ISN'T WHAT ANYONE EXPECTED 🕊️
+The Hollywood legend died December 22 at 96 at his Carmel, California ranch, and his death certificate just revealed he was cremated the very next day. No cemetery. No memorial site. TMZ reports his ashes were designated to be kept at the Carmel home of his longtime business manager, Howard Bernstein, who also held his health care power of attorney.
+Where does this rank among Hollywood's most surprising send-offs? Drop your favorite Eastwood moment below 👇
+pics: /workspace/pb_media/eastwood2019.jpg (Clint Eastwood 2019, 677x902, public domain). Article live: /articles/clint-eastwood-death-certificate.html commit 6dfe3b9
