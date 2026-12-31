@@ -704,4 +704,18 @@ dict(slug='ariana-ricky-rekindled',
       "Garcia was arrested in October 2025 and charged with sexual battery of a minor. She has pleaded not guilty and is out on $25,000 bail ahead of a February 1 trial at the Bonneville County Courthouse.",
       "Beacon Babes, should Amazon be screening its drivers more?!"]),
 
+  dict(slug='vicki-gunvalson-engaged-michael-smith',
+    title="Vicki Gunvalson is engaged: RHOC star says yes to boyfriend Michael Smith",
+    dek="The OG of the OC announced her fourth engagement, calling it the ultimate WOO HOO moment to wrap 2026.",
+    cat='Culture',
+    date='December 31, 2026',
+    img='vicki-gunvalson-engaged-michael-smith.jpg',
+    credit='photo: Page Six',
+    source_url='https://x.com/popbeacondaily/status/2138639026022240321',
+    body=[
+      "Vicki Gunvalson is starting 2027 with a ring on it. The Real Housewives of Orange County OG announced she is engaged to boyfriend Michael Smith, posting the news on Instagram with the caption 'And that's a wrap on 2026... with the ultimate WOO HOO moment! I said YES!'",
+      "People reports the couple has been dating for about four years after going public in 2022. This is Vicki's fourth engagement and third trip down the aisle, following marriages to Michael Wolfsmith and Donn Gunvalson and an engagement to Steve Lodge that ended in 2021.",
+      "The news drew congratulations from Andy Cohen, Patti Stanger and former RHOC co-star Shannon Beador within hours.",
+      "Beacon Babes, will Bravo film the wedding?!"]),
+
 ]
