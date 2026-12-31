@@ -664,4 +664,30 @@ dict(slug='ariana-ricky-rekindled',
       "The song won Video of the Year at the first YouTube Music Awards and is widely credited with opening Western listeners' doors to K-pop's second generation. SNSD remains one of the most influential girl groups ever.",
       "Beacon Babes, where does 'I Got a Boy' rank in K-pop history?!"]),
 
+  dict(slug='donna-summer-78th-birthday',
+    title="Donna Summer would have turned 78 today",
+    dek="The Queen of Disco was born on New Year's Eve 1948, and her hits still run every dance floor.",
+    cat='Music',
+    date='December 31, 2026',
+    img='donna-summer-78th-birthday.jpg',
+    credit='photo: Francesco Scavullo, via Wikimedia Commons, public domain',
+    source_url='https://x.com/popbeacondaily/status/2138631813488595376',
+    body=[
+      "The Queen of Disco was born December 31, 1948 in Boston, and would have turned 78 today. Donna Summer gave the world 'Last Dance,' 'Hot Stuff' and 'I Feel Love,' the Giorgio Moroder-built track that helped invent modern dance music.",
+      "Her late-'70s run set the template for every dance-pop star after her: 'Last Dance' won both an Oscar and a Grammy, 'I Feel Love' still sounds like the future, and she kept scoring hits across three decades before her death in May 2012 at 63.",
+      "Beacon Babes, what's your favorite Donna track?!"]),
+
+  dict(slug='bts-arirang-tour-record',
+    title="BTS's 'Arirang' tour closed 2026 with 4.83 million fans and 77 sellouts",
+    dek="BigHit's year-end numbers make the run the highest annual gross ever reported to Billboard Boxscore.",
+    cat='Music',
+    date='December 31, 2026',
+    img='bts-arirang-tour-record.jpg',
+    credit='graphic via @popbeacondaily (X)',
+    source_url='https://x.com/popbeacondaily/status/2138632056213020792',
+    body=[
+      "The numbers are officially in: BigHit Music says BTS played to 4.83 million fans across all 77 'Arirang' world tour dates in 30 cities in 2026, and every single show sold out, per Variety.",
+      "Billboard had already called the record: BTS's $586.3 million gross through September 30 is the highest annual total ever reported to its Boxscore service, and Pollstar ranked BTS the year's No. 1 touring act with $771.5 million. Twenty more dates are already on deck for the 2027 leg.",
+      "Beacon Babes, who caught the Arirang run this year?!"]),
+
 ]
