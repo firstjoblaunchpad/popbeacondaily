@@ -690,4 +690,18 @@ dict(slug='ariana-ricky-rekindled',
       "Billboard had already called the record: BTS's $586.3 million gross through September 30 is the highest annual total ever reported to its Boxscore service, and Pollstar ranked BTS the year's No. 1 touring act with $771.5 million. Twenty more dates are already on deck for the 2027 leg.",
       "Beacon Babes, who caught the Arirang run this year?!"]),
 
+  dict(slug='amazon-driver-idaho-teen-texts-law',
+    title="Amazon driver accused of sex with teen boy 13 times sent him the exact law she was breaking",
+    dek="Prosecutors say Alexis Garcia texted the 16-year-old a screenshot of the Idaho statute with the warning 'You can never tell anyone.'",
+    cat='Culture',
+    date='December 31, 2026',
+    img='amazon-driver-idaho-teen-texts-law.jpg',
+    credit='photo: Bonneville County Jail booking photo, via The Irish Sun',
+    source_url='https://x.com/popbeacondaily/status/2138636109521539408',
+    body=[
+      "An Amazon delivery driver in Idaho Falls is accused of having sex with a 16-year-old boy 13 times, and prosecutors say she texted him a screenshot of the exact Idaho law she was breaking along with the warning 'You can never tell anyone.'",
+      "Court documents obtained by the New York Post say Alexis Garcia, 27, snuck into the teen's family home roughly ten times in a month, plus three hookups at her own place, all while telling him what she was doing was illegal. Among thousands of texts, police say she wrote 'We can never say we had sex, like you need to be deleting your messages,' kept a 'secret folder' of videos and images of the boy, and threatened to report his mom to ICE.",
+      "Garcia was arrested in October 2025 and charged with sexual battery of a minor. She has pleaded not guilty and is out on $25,000 bail ahead of a February 1 trial at the Bonneville County Courthouse.",
+      "Beacon Babes, should Amazon be screening its drivers more?!"]),
+
 ]
