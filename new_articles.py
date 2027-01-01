@@ -1,5 +1,17 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='billboard-year-end-crowns-2026',
+    title="Taylor Swift is Billboard's Top Artist of 2026 for a record fifth time",
+    dek="The year-end crowns are all handed out: Ella Langley's 'Choosin' Texas' is the No. 1 song, Drake lands a ninth R&B/Hip-Hop title, and BTS owns the biggest tour ever.",
+    cat='Music',
+    date='December 31, 2026',
+    img='billboard-year-end-crowns-2026.jpg',
+    credit='via Billboard',
+    source_url='https://x.com/popbeacondaily/status/2138812350748581925',
+    body=[
+      "Beacon Babes, Billboard's 2026 year-end charts are officially in, and the crowns went everywhere. Taylor Swift is Billboard's Top Artist of 2026, her record-extending fifth year-end win after 2009, 2015, 2023 and 2024, per Billboard. She also landed four Hot 100 No. 1s during the chart year, more than any other act: 'The Fate of Ophelia,' 'Opalite,' 'Patient Zero' and 'I Knew It, I Knew You.'",
+      "Ella Langley's 'Choosin' Texas' finishes as the No. 1 song of the year after a record-shattering run, and she is the year's top streaming artist. Morgan Wallen repeats as Top Country Artist and takes the No. 1 album with 'I'm the Problem,' while Drake extends his all-time record with a ninth year-end Top R&B/Hip-Hop Artist title. And BTS closed 2026 with the biggest tour Billboard Boxscore has ever logged: 77 sold-out Arirang shows and $586.3 million grossed.",
+      "Beacon Babes, did your favorite get a crown this year?!"]),
   dict(slug='ariana-grande-focker-in-law-box-office-flop', title="Ariana Grande's 'Focker In-Law' flops with $119M worldwide", dek="The sequel wrapped its theatrical run as the lowest-grossing film in Meet the Parents history, per Forbes.", cat='Culture', date='December 26, 2026', img='ariana-grande-focker-in-law-box-office-flop.jpg', credit='via Forbes', source_url='https://x.com/popbeacondaily/status/2136986697057386905',
     body=["Ariana Grande's big-screen comedy turn ends on a rough note: 'Focker In-Law' wrapped its theatrical run with $119 million worldwide against a $90 million production budget, according to Forbes, making it the lowest-grossing film in Meet the Parents franchise history.", "For context, every other entry cleared $300 million worldwide: Meet the Fockers took $516.6 million in 2004, Meet the Parents $330.4 million in 2000 and Little Fockers $310.6 million in 2010. The fourth film opened November 25 to a 36% critics score on Rotten Tomatoes, though audiences went the other way at 86% on the Popcornmeter.", "The franchise is not dead on arrival, but the sequel is heading to digital this week after one of the year's quietest theatrical exits. Whether a streaming audience turns 'Focker In-Law' into a hit the way the first film eventually did is the next chapter."]),
   dict(slug='jumanji-open-world-christmas-record', title='Jumanji: Open World breaks the Christmas Day box office record', dek='$25.8M on Christmas Day, the biggest debut ever for a movie that opened on the holiday.', cat='Culture', date='December 26, 2026', img='jumanji-open-world-christmas-record.jpg', credit='card via @popbeacondaily (X)', source_url='https://x.com/popbeacondaily/status/2136964437231964521',
