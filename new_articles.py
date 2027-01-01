@@ -923,7 +923,7 @@ dict(slug='ariana-ricky-rekindled',
     date='January 1, 2027',
     img='sabrina-carpenter-sc8-album-2027.jpg',
     credit='photos: Wikimedia Commons, CC BY 4.0 / CC BY-SA 4.0',
-    source_url='',
+    source_url='https://x.com/popbeacondaily/status/2138991778317406429',
     body=[
       "Beacon Babes, the rollout clock just started. Sabrina Carpenter confirmed her eighth album is coming in 2027, telling her email list new music is on the way, and she rang in the New Year with a recap carousel that fans immediately decoded.",
       "One photo in the carousel shows her in the studio with Jack Antonoff, her frequent collaborator and the producer behind her last two albums, and fans believe he is already locked in on the new record. She has not officially confirmed who worked on the album, so file the Antonoff reunion under strong hunch.",
