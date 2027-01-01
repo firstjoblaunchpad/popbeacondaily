@@ -1,5 +1,18 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='youtube-billboard-charts-return-2027',
+    title="YouTube is back on the Billboard charts in 2027 with new stream math",
+    dek="YouTube returns with the Jan 16, 2027 charts a year after leaving: 1,500 free streams now equal one album sale, down from 2,500, and the Hot 100 gets the new math too.",
+    cat='Music',
+    date='January 1, 2027',
+    img='youtube-billboard-charts-return-2027.jpg',
+    credit='via Billboard',
+    source_url='https://x.com/popbeacondaily/status/2138874016802672819',
+    body=[
+      "Beacon Babes, the chart math just changed. Billboard and YouTube have reached a new agreement, and YouTube returns to the Billboard charts with the charts dated Jan. 16, 2027, about a year after it walked out over a paid-weighting dispute, per Billboard.",
+      "The new terms: 1,500 ad-supported free streams now equal one album sale, down from the old 2,500 bar, while paid streams stay at 1,000 for one. The change also applies to the Hot 100, so songs get the new math too.",
+      "YouTube left the charts with those dated Jan. 31, 2026, after the two sides failed to agree on how its free streams should be weighted. Its return hands YouTube a bigger say in how albums chart in 2027, right as the year's release slate gets moving.",
+      "Beacon Babes, does YouTube coming back change who tops the Hot 100 in 2027?!"]),
   dict(slug='ye-nye-abu-dhabi',
     title="Ye is ringing in New Year's Eve in Abu Dhabi ahead of his first Middle East show since 2013",
     dek="Ye headlines Zayed Sports City Stadium on Saturday, January 2, closing out a record-breaking 2026 stadium run.",
