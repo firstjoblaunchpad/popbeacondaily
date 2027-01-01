@@ -1,5 +1,19 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='alicia-keys-2027-grammys-host',
+    title="Alicia Keys is back to host the 2027 Grammys",
+    dek="The 17-time Grammy winner announced her third hosting stint live from Times Square during Rockin' Eve; the show returns to ABC for the first time since 1972.",
+    cat='Music',
+    date='January 1, 2027',
+    img='alicia-keys-2027-grammys-host.jpg',
+    credit='via Billboard · photo: Philip Romano via Wikimedia Commons, CC BY 4.0',
+    source_url='https://x.com/popbeacondaily/status/2138897092240437501',
+    body=[
+      "Beacon Babes, the host of Music's Biggest Night is back. Alicia Keys will return as host of the 2027 Grammys, announced live from Times Square just after midnight during Dick Clark's New Year's Rockin' Eve with Ryan Seacrest, per the Recording Academy.",
+      "The 17-time Grammy winner takes the stage at Crypto.com Arena on Sunday, Feb. 7, 2027, when the telecast airs on ABC for the first time since 1972, per Billboard. Keys becomes the first woman to host the show three times; she previously hosted in 2019 and 2020.",
+      "The announcement lands in a packed 10-day stretch: her first joint album with Swizz Beatz, 'Lovers Rose,' drops Feb. 5, and she performs 'America the Beautiful' at the Super Bowl LXI opening ceremony on Feb. 14.",
+      "'Every time I walk onto that stage, I feel something special,' Keys said in her statement.",
+      "Beacon Babes, is Alicia the right pick to bring the Grammys back to ABC?!"]),
   dict(slug='youtube-billboard-charts-return-2027',
     title="YouTube is back on the Billboard charts in 2027 with new stream math",
     dek="YouTube returns with the Jan 16, 2027 charts a year after leaving: 1,500 free streams now equal one album sale, down from 2,500, and the Hot 100 gets the new math too.",
