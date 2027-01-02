@@ -1,5 +1,20 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='hot-100-jan-2-2027-all-christmas',
+    title="The first Hot 100 of 2027 is all Christmas, all ten spots",
+    dek="Mariah opens the year at #1 for a 26th week, and Christmas topping both of Billboard's big charts at once hasn't happened since the winter of 1958-59.",
+    cat='Chart Tea',
+    date='January 2, 2027',
+    img='hot-100-jan2-2027.jpg',
+    credit='list: Billboard Hot 100, week of January 2, 2027',
+    source_url='https://x.com/popbeacondaily/status/2139399715191971934',
+    body=[
+      "Beacon Babes, Billboard rang in 2027 the only way it knows how: with an all-Christmas top ten. The first Hot 100 of the year, dated January 2, has ten holiday classics holding every spot, and Mariah Carey's All I Want For Christmas Is You opens the year at #1 for a 26th total week.",
+      "The full ten: Mariah at 1, Wham!'s Last Christmas at 2, Brenda Lee's Rockin' Around The Christmas Tree at 3, Bobby Helms' Jingle Bell Rock at 4, Ariana Grande's Santa Tell Me at 5, Andy Williams at 6, Kelly Clarkson at 7, The Ronettes' Sleigh Ride at 8, Nat King Cole at 9 and Jose Feliciano at 10.",
+      "It is a double crown too. Bing Crosby's Ultimate Christmas sits at #1 on the Billboard 200 the same week, meaning Christmas tops both of Billboard's big charts at once for the first time since the winter of 1958-59. Stevie Wonder's What Christmas Means To Me also debuts at #40 as the chart's hot shot.",
+      "The chart's tracking week was December 18-24, so the calendar has caught up: the next Hot 100, dated January 9, is when the holiday take-over finally thaws.",
+      "Beacon Babes, how many of these ten are still on your playlist?!"
+    ]),
 
   dict(slug='gracie-abrams-paul-mescal-engaged',
     title="Gracie Abrams and Paul Mescal are engaged after two years of dating",
