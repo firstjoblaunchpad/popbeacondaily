@@ -1,5 +1,20 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+
+  dict(slug='gracie-abrams-paul-mescal-engaged',
+    title="Gracie Abrams and Paul Mescal are engaged after two years of dating",
+    dek="Gracie posted the ring and an embroidered 'p + g' dated December 29, and Nell Mescal already called her 'my sister forever.'",
+    cat='Culture',
+    date='January 2, 2027',
+    img='gracie-paul-engaged.jpg',
+    credit='photos: Wikimedia Commons, CC BY 3.0 / CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2139396165623759202',
+    body=[
+      "Beacon Babes, wedding bells are ringing. Gracie Abrams and Paul Mescal announced their engagement on Instagram January 2, posting a photo of a two-stone silver ring and an embroidered 'p + g' on white fabric dated December 29, alongside a shot of a white floral wreath and a veil.",
+      "People confirmed the engagement, reporting the couple got engaged after two years of dating, and Nell Mescal was quick to claim her, commenting 'my sister forever' under the post.",
+      "The pair, first linked in summer 2024, kept their relationship largely off camera until the holiday season turned into a proposal. Abrams, 27, the daughter of JJ Abrams and Katie McGrath, and the Irish Normal People star haven't shared wedding details yet.",
+      "Beacon Babes, are we already crying over this one?!"
+    ]),
   dict(slug='aspen-nye-2027-celebrity-roundup',
     title="Tate McRae, Kylie Jenner and Timothée Chalamet turned New Year's Eve in Aspen into a runway",
     dek="Tate McRae braved the cold in a sheer black lace catsuit while Kylie Jenner and Hailey Bieber kept it thigh-skimming and Chalamet went full mountain cowboy.",
