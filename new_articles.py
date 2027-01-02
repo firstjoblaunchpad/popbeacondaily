@@ -1,5 +1,20 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='drake-2026-most-streamed-rapper',
+    title="Drake closes 2026 as Spotify's most-streamed rapper for a 12th straight year",
+    dek="21.6 billion streams across all his credits, and he still led all artists in the US.",
+    cat='Music',
+    date='January 2, 2027',
+    img='drake-2026-most-streamed-rapper.jpg',
+    credit='via HotNewHipHop',
+    source_url='https://x.com/popbeacondaily/status/2139422138583204285',
+    body=[
+      "Beacon Babes, the throne did not move. Drake closed 2026 as Spotify's most-streamed rapper for the 12th consecutive year, pulling in 21.6 billion streams across all his credits, and per HotNewHipHop he still led all artists in the US, not just the rap lane.",
+      "The run backs itself up on the calendar too: he dropped a triple album on May 15, 2026 with ICEMAN, MAID OF HONOUR and HABIBTI, and a 2027 world tour is already on the board.",
+      "Twelve straight years at the top of the rap streams is not a streak anymore, it is a default setting. The only real question left is what it takes to knock him off it.",
+      "Beacon Babes, is anyone ever taking that crown from him?!"
+    ]),
+
   dict(slug='hot-100-jan-2-2027-all-christmas',
     title="The first Hot 100 of 2027 is all Christmas, all ten spots",
     dek="Mariah opens the year at #1 for a 26th week, and Christmas topping both of Billboard's big charts at once hasn't happened since the winter of 1958-59.",
