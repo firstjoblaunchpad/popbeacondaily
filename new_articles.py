@@ -1,5 +1,18 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='trump-airborne-fentanyl-iran-claim',
+    title="Trump says Iran planned to deploy 'airborne fentanyl' over large US cities",
+    dek="The claim lands in his late-night statement laying out alleged Iranian plots as the US and Israel strike Iran; the fentanyl allegation is his own and is not independently confirmed.",
+    cat='Politics',
+    date='January 1, 2027',
+    img='trump_fentanyl.jpg',
+    credit='via Truth Social · photo: The White House (public domain)',
+    source_url='https://x.com/popbeacondaily/status/2139179954596200751',
+    body=[
+      "Beacon Babes, this one is wild. President Trump says Iran planned to deploy 'airborne fentanyl' over large US cities, per his statement posted late Thursday night on Truth Social and X.",
+      "The claim sits inside a longer list of alleged Iranian plots he laid out as the US and Israel carried out strikes on Iran: assassination plots against US officials, a plan to mine and close the Strait of Hormuz, an accelerated nuclear push and the alleged aerosolized fentanyl plot aimed at large population centers.",
+      "The statement also reached back to June's Operation Midnight Hammer strikes. The fentanyl allegation is the President's own account and has not been independently confirmed, and no US agency has announced any chemical deployment.",
+      "Beacon Babes, is 'airborne fentanyl' a real threat or the wildest claim of 2027?!"]),
   dict(slug='alicia-keys-2027-grammys-host',
     title="Alicia Keys is back to host the 2027 Grammys",
     dek="The 17-time Grammy winner announced her third hosting stint live from Times Square during Rockin' Eve; the show returns to ABC for the first time since 1972.",
