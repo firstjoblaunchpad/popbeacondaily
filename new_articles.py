@@ -1,5 +1,19 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='aspen-nye-2027-celebrity-roundup',
+    title="Tate McRae, Kylie Jenner and Timothée Chalamet turned New Year's Eve in Aspen into a runway",
+    dek="Tate McRae braved the cold in a sheer black lace catsuit while Kylie Jenner and Hailey Bieber kept it thigh-skimming and Chalamet went full mountain cowboy.",
+    cat='Culture',
+    date='January 2, 2027',
+    img='aspen-nye-2027-celebrity-roundup.jpg',
+    credit='photos: Wikimedia Commons, CC BY 2.0 / CC BY-SA 4.0',
+    source_url='https://x.com/popbeacondaily/status/2139354250610180221',
+    body=[
+      "Beacon Babes, Aspen was THE place to be on New Year's Eve. Tate McRae braved the freezing temps in a sheer black lace catsuit (leopard-print bodysuit included, boots on the snow), while Kylie Jenner and Hailey Bieber both stepped out in thigh-skimming fits for the holiday, per Vogue and the Daily Mail.",
+      "And then there was Timothée Chalamet, who closed out 2026 in full mountain-cowboy mode, leading a pack of celebrities who flocked to the slopes for the countdown. Aspen has quietly become the celebrity NYE capital, with Mariah Carey and the twins doing their holiday shopping there just a week ago.",
+      "From a lace catsuit in the snow to a Stetson at midnight, the fits were undefeated. Beacon Babes: whose look wins the Aspen crown?!"
+    ]),
+
   dict(slug='songwriters-streaming-royalty-increase-2027',
     title="Songwriters' streaming royalty rate rises to 15.35% of service revenue today",
     dek="The final scheduled increase under the current streaming framework takes effect Jan 1, alongside a mechanical bump to 13.6 cents per song on physical copies and downloads.",
