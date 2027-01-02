@@ -1,5 +1,19 @@
 # auto-generated Dec 26 2026 catch-up articles (Dec 22-26)
 NEWART = [
+  dict(slug='songwriters-streaming-royalty-increase-2027',
+    title="Songwriters' streaming royalty rate rises to 15.35% of service revenue today",
+    dek="The final scheduled increase under the current streaming framework takes effect Jan 1, alongside a mechanical bump to 13.6 cents per song on physical copies and downloads.",
+    cat='Music',
+    date='January 1, 2027',
+    img='songwriters_royalty.jpg',
+    credit='via The Music Ninja · photo: Wikimedia Commons',
+    source_url='https://x.com/popbeacondaily/status/2139183190145163552',
+    body=[
+      "Beacon Babes, songwriters start 2027 with a raise. Starting today, the all-in US streaming royalty rate for songwriters and publishers rises to 15.35% of a streaming service's revenue, up from 15.3% in 2026, under the Copyright Royalty Board's current rate framework.",
+      "Physical and download money went up too: the statutory mechanical rate on vinyl, CDs and permanent downloads jumps from 13.1 to 13.6 cents per song (or 2.62 cents per minute for longer works), a cost-of-living adjustment set in a November notice. At 13.6 cents, 1,000 pressed copies generate $136 for writers and publishers.",
+      "The streaming bump is the last scheduled increase under the current framework: the Copyright Royalty Board hears the fight over the 2028-2032 rates this spring, and The MLC plans to start paying out unclaimed mechanical royalties by market share in April 2027.",
+      "Beacon Babes, is this a real raise for music's writers or a rounding error?!"
+    ]),
   dict(slug='trump-airborne-fentanyl-iran-claim',
     title="Trump says Iran planned to deploy 'airborne fentanyl' over large US cities",
     dek="The claim lands in his late-night statement laying out alleged Iranian plots as the US and Israel strike Iran; the fentanyl allegation is his own and is not independently confirmed.",
